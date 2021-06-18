@@ -1,0 +1,204 @@
+
+package es.gossan.it.aeat.sii.v1_1;
+
+import javax.xml.bind.annotation.XmlAccessType;
+import javax.xml.bind.annotation.XmlAccessorType;
+import javax.xml.bind.annotation.XmlElement;
+import javax.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Clase Java para LRFiltroFactInformadasProveedorType complex type.
+ * 
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * 
+ * <pre>
+ * &lt;complexType name="LRFiltroFactInformadasProveedorType">
+ *   &lt;complexContent>
+ *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSiiImputacion">
+ *       &lt;sequence>
+ *         &lt;element name="Proveedor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType" minOccurs="0"/>
+ *         &lt;element name="NumSerieFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextoIDFacturaType" minOccurs="0"/>
+ *         &lt;element name="EstadoCuadre" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}EstadoCuadreImputacionType" minOccurs="0"/>
+ *         &lt;element name="FechaExpedicion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RangoFechaType" minOccurs="0"/>
+ *         &lt;element name="FechaOperacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RangoFechaType" minOccurs="0"/>
+ *         &lt;element name="ClavePaginacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ClavePaginacionProveedorType" minOccurs="0"/>
+ *       &lt;/sequence>
+ *     &lt;/extension>
+ *   &lt;/complexContent>
+ * &lt;/complexType>
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "LRFiltroFactInformadasProveedorType", namespace = "https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/ConsultaLR.xsd", propOrder = {
+    "proveedor",
+    "numSerieFacturaEmisor",
+    "estadoCuadre",
+    "fechaExpedicion",
+    "fechaOperacion",
+    "clavePaginacion"
+})
+public class LRFiltroFactInformadasProveedorType
+    extends RegistroSiiImputacion
+{
+
+    @XmlElement(name = "Proveedor")
+    protected PersonaFisicaJuridicaUnicaESType proveedor;
+    @XmlElement(name = "NumSerieFacturaEmisor")
+    protected String numSerieFacturaEmisor;
+    @XmlElement(name = "EstadoCuadre")
+    protected String estadoCuadre;
+    @XmlElement(name = "FechaExpedicion")
+    protected RangoFechaType fechaExpedicion;
+    @XmlElement(name = "FechaOperacion")
+    protected RangoFechaType fechaOperacion;
+    @XmlElement(name = "ClavePaginacion")
+    protected ClavePaginacionProveedorType clavePaginacion;
+
+    /**
+     * Obtiene el valor de la propiedad proveedor.
+     * 
+     * @return
+     *     possible object is
+     *     {@link PersonaFisicaJuridicaUnicaESType }
+     *     
+     */
+    public PersonaFisicaJuridicaUnicaESType getProveedor() {
+        return proveedor;
+    }
+
+    /**
+     * Define el valor de la propiedad proveedor.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link PersonaFisicaJuridicaUnicaESType }
+     *     
+     */
+    public void setProveedor(PersonaFisicaJuridicaUnicaESType value) {
+        this.proveedor = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad numSerieFacturaEmisor.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getNumSerieFacturaEmisor() {
+        return numSerieFacturaEmisor;
+    }
+
+    /**
+     * Define el valor de la propiedad numSerieFacturaEmisor.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setNumSerieFacturaEmisor(String value) {
+        this.numSerieFacturaEmisor = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad estadoCuadre.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getEstadoCuadre() {
+        return estadoCuadre;
+    }
+
+    /**
+     * Define el valor de la propiedad estadoCuadre.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setEstadoCuadre(String value) {
+        this.estadoCuadre = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad fechaExpedicion.
+     * 
+     * @return
+     *     possible object is
+     *     {@link RangoFechaType }
+     *     
+     */
+    public RangoFechaType getFechaExpedicion() {
+        return fechaExpedicion;
+    }
+
+    /**
+     * Define el valor de la propiedad fechaExpedicion.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link RangoFechaType }
+     *     
+     */
+    public void setFechaExpedicion(RangoFechaType value) {
+        this.fechaExpedicion = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad fechaOperacion.
+     * 
+     * @return
+     *     possible object is
+     *     {@link RangoFechaType }
+     *     
+     */
+    public RangoFechaType getFechaOperacion() {
+        return fechaOperacion;
+    }
+
+    /**
+     * Define el valor de la propiedad fechaOperacion.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link RangoFechaType }
+     *     
+     */
+    public void setFechaOperacion(RangoFechaType value) {
+        this.fechaOperacion = value;
+    }
+
+    /**
+     * Obtiene el valor de la propiedad clavePaginacion.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ClavePaginacionProveedorType }
+     *     
+     */
+    public ClavePaginacionProveedorType getClavePaginacion() {
+        return clavePaginacion;
+    }
+
+    /**
+     * Define el valor de la propiedad clavePaginacion.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ClavePaginacionProveedorType }
+     *     
+     */
+    public void setClavePaginacion(ClavePaginacionProveedorType value) {
+        this.clavePaginacion = value;
+    }
+
+}

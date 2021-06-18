@@ -1,0 +1,19 @@
+package es.gossan.it.aeat.sii.model;
+
+import javax.xml.bind.annotation.XmlElement;
+
+import es.gossan.it.aeat.sii.v1_1.RespuestaLRFEmitidasType;
+
+public class BodySiiResponse {
+    private RespuestaLRFEmitidasType respuestaLRFEmitidasType;
+
+    @XmlElement(name = "RespuestaLRFacturasEmitidas", namespace = "https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd")
+    public RespuestaLRFEmitidasType getRespuestaLRFEmitidasType() {
+        return respuestaLRFEmitidasType;
+    }
+
+    public void setRespuestaLRFEmitidasType(RespuestaLRFEmitidasType respuestaLRFEmitidasType) {
+        this.respuestaLRFEmitidasType = respuestaLRFEmitidasType;
+    }
+
+}
