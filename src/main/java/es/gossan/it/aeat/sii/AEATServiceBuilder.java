@@ -9,10 +9,10 @@ import java.security.SecureRandom;
 import javax.net.ssl.KeyManagerFactory;
 import javax.net.ssl.SSLContext;
 import javax.net.ssl.SSLSocketFactory;
-import javax.xml.ws.BindingProvider;
 
 import es.gossan.it.aeat.sii.v1_1.SiiSOAP;
 import es.gossan.it.aeat.sii.v1_1.SiiService;
+import jakarta.xml.ws.BindingProvider;
 
 public final class AEATServiceBuilder {
 

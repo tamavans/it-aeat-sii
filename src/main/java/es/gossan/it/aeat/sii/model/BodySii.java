@@ -1,6 +1,6 @@
 package es.gossan.it.aeat.sii.model;
 
-import javax.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlElement;
 
 import es.gossan.it.aeat.sii.v1_1.SuministroLRFacturasEmitidas;
 

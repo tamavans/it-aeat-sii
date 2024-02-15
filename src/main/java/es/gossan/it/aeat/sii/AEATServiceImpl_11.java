@@ -17,7 +17,7 @@ public class AEATServiceImpl_11 implements AEATService {
     public RespuestaLRFEmitidasType send(SuministroLRFacturasEmitidas invoices) throws DataException {
         try {
             return service.suministroLRFacturasEmitidas(invoices);
-        } catch (javax.xml.ws.soap.SOAPFaultException soapEx) {
+        } catch (jakarta.xml.ws.soap.SOAPFaultException soapEx) {
             throw new DataException(soapEx.getFault().getFaultString(), soapEx);
         }
     }
@@ -25,7 +25,7 @@ public class AEATServiceImpl_11 implements AEATService {
     public RespuestaLRBajaFEmitidasType remove(BajaLRFacturasEmitidas invoices) throws DataException {
         try {
             return service.anulacionLRFacturasEmitidas(invoices);
-        } catch (javax.xml.ws.soap.SOAPFaultException soapEx) {
+        } catch (jakarta.xml.ws.soap.SOAPFaultException soapEx) {
             throw new DataException(soapEx.getFault().getFaultString(), soapEx);
         }
     }
