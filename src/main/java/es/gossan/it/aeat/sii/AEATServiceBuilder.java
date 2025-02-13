@@ -1,37 +1,40 @@
 package es.gossan.it.aeat.sii;
 
-import java.io.File;
 import java.io.FileInputStream;
-import java.io.InputStream;
+import java.io.IOException;
+import java.security.KeyManagementException;
 import java.security.KeyStore;
-import java.security.SecureRandom;
+import java.security.KeyStoreException;
+import java.security.NoSuchAlgorithmException;
+import java.security.UnrecoverableKeyException;
+import java.security.cert.CertificateException;
+import java.security.cert.X509Certificate;
 
 import javax.net.ssl.KeyManagerFactory;
 import javax.net.ssl.SSLContext;
-import javax.net.ssl.SSLSocketFactory;
+import javax.net.ssl.TrustManager;
+import javax.net.ssl.X509TrustManager;
 
-import es.gossan.it.aeat.sii.v1_1.SiiSOAP;
-import es.gossan.it.aeat.sii.v1_1.SiiService;
-import jakarta.xml.ws.BindingProvider;
+import org.apache.cxf.configuration.jsse.TLSClientParameters;
+import org.apache.cxf.endpoint.Client;
+import org.apache.cxf.frontend.ClientProxy;
+import org.apache.cxf.transport.http.HTTPConduit;
+
+import es.gossan.it.aeat.sii.suministrofactEmitidas.SiiSOAP;
+import es.gossan.it.aeat.sii.suministrofactEmitidas.SiiService;
 
 public final class AEATServiceBuilder {
-
-    public enum Version {
-        V1_1;
-    }
 
     public enum EndPoint {
         PRODUCT, TEST;
     }
 
     private EndPoint selectedEndPoint;
-    private Version selectedVersion;
 
     private String passwd;
     private String certificatePath;
 
-    public AEATServiceBuilder(Version version, EndPoint endPoint) {
-        this.selectedVersion = version;
+    public AEATServiceBuilder(EndPoint endPoint) {
         this.selectedEndPoint = endPoint;
     }
 
@@ -46,13 +49,9 @@ public final class AEATServiceBuilder {
     }
 
     public AEATService build() {
-        AEATService service = null;
         debugMode();
 
-        if (Version.V1_1.equals(selectedVersion)) {
-            service = new AEATServiceImpl_11(setUpEndPointV11());
-        }
-        return service;
+        return new AEATServiceImpl(setUpEndPoint());
     }
 
     private void debugMode() {
@@ -65,7 +64,7 @@ public final class AEATServiceBuilder {
         }
     }
 
-    private SiiSOAP setUpEndPointV11() {
+    private SiiSOAP setUpEndPoint() {
         SiiSOAP service = null;
 
         if (EndPoint.PRODUCT.equals(selectedEndPoint)) {
@@ -74,10 +73,8 @@ public final class AEATServiceBuilder {
             service = new SiiService().getSuministroFactEmitidasPruebas();
         }
 
-        BindingProvider bindingProvider = (BindingProvider) service;
         try {
-            bindingProvider.getRequestContext().put("com.sun.xml.internal.ws.transport.https.client.SSLSocketFactory",
-                    getFactory(new File(certificatePath), passwd));
+            configureSSL(service, "PKCS12", certificatePath, passwd);
         } catch (Exception e) {
             throw new NotServiceAvailable();
         }
@@ -85,21 +82,70 @@ public final class AEATServiceBuilder {
         return service;
     }
 
-    private final static SSLSocketFactory getFactory(File pKeyFile, String pKeyPassword) throws Exception {
+    /**
+     * Configura el contexto SSL para la comunicación segura.
+     *
+     * @param soapClientProxy
+     *            Objeto proxy del cliente SOAP.
+     * @param keyStoreType
+     *            Tipo de almacén de claves.
+     * @param keyStorePath
+     *            Ruta al archivo del almacén de claves.
+     * @param keyStorePassword
+     *            Contraseña del almacén de claves.
+     */
+    private static void configureSSL(Object soapClientProxy, String keyStoreType, String keyStorePath, String keyStorePassword)
+            throws KeyStoreException, NoSuchAlgorithmException, CertificateException, IOException, UnrecoverableKeyException, KeyManagementException {
 
-        KeyManagerFactory keyManagerFactory = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm()); // KeyManagerFactory.getInstance("SunX509");
-        KeyStore keyStore = KeyStore.getInstance(KeyStore.getDefaultType()); // KeyStore.getInstance("PKCS12");
+        // Cargar el keystore del cliente
+        KeyStore keyStore = KeyStore.getInstance(keyStoreType);
+        keyStore.load(new FileInputStream(keyStorePath), keyStorePassword.toCharArray());
 
-        InputStream keyInput = new FileInputStream(pKeyFile);
-        keyStore.load(keyInput, pKeyPassword.toCharArray());
-        keyInput.close();
+        // Crear KeyManager para el keystore
+        KeyManagerFactory keyManagerFactory = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm());
+        keyManagerFactory.init(keyStore, keyStorePassword.toCharArray());
 
-        keyManagerFactory.init(keyStore, pKeyPassword.toCharArray());
+        // Crear SSLContext
+        SSLContext sslContext = SSLContext.getInstance("TLS");
+        sslContext.init(keyManagerFactory.getKeyManagers(), builtTrustManager(false), null);
 
-        SSLContext context = SSLContext.getInstance("TLS");
-        context.init(keyManagerFactory.getKeyManagers(), null, new SecureRandom());
+        // Configurar CXF para usar SSL
+        Client client = ClientProxy.getClient(soapClientProxy);
+        HTTPConduit conduit = (HTTPConduit) client.getConduit();
 
-        return context.getSocketFactory();
+        TLSClientParameters tlsParams = new TLSClientParameters();
+        tlsParams.setSSLSocketFactory(sslContext.getSocketFactory());
+        tlsParams.setDisableCNCheck(false); // Deshabilita la validación del CN (Common Name)
+
+        conduit.setTlsClientParameters(tlsParams);
     }
 
+    /**
+     * Crea un conjunto de TrustManagers para validar certificados.
+     *
+     * @param trustEveryone
+     *            Indica si se deben confiar en todos los certificados.
+     * @return Un array de TrustManager configurado.
+     */
+    private static TrustManager[] builtTrustManager(boolean trustEveryone) {
+        if (trustEveryone) {
+            // Crear TrustManager que confía en todos los certificados del servidor.
+            return new TrustManager[] { new X509TrustManager() {
+                public void checkClientTrusted(X509Certificate[] chain, String authType) {
+                    // Sin validación del cliente
+                }
+
+                public void checkServerTrusted(X509Certificate[] chain, String authType) {
+                    // Sin validación del servidor
+                }
+
+                public X509Certificate[] getAcceptedIssuers() {
+                    return new X509Certificate[0];
+                }
+            } };
+        } else {
+            // El contexto SSL utilizará los TrustManager predeterminados configurados en el sistema.
+            return null;
+        }
+    }
 }

@@ -1,9 +1,8 @@
 package es.gossan.it.aeat.sii.model;
 
+import es.gossan.it.aeat.sii.suministrolr.SuministroLRFacturasEmitidas;
 import jakarta.xml.bind.annotation.XmlElement;
 import jakarta.xml.bind.annotation.XmlRootElement;
-
-import es.gossan.it.aeat.sii.v1_1.SuministroLRFacturasEmitidas;
 
 @XmlRootElement(name = "Envelope", namespace = "http://schemas.xmlsoap.org/soap/envelope/")
 public class EnvelopeSII {

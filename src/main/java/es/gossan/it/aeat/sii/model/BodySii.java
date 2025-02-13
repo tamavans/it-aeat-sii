@@ -1,8 +1,7 @@
 package es.gossan.it.aeat.sii.model;
 
+import es.gossan.it.aeat.sii.suministrolr.SuministroLRFacturasEmitidas;
 import jakarta.xml.bind.annotation.XmlElement;
-
-import es.gossan.it.aeat.sii.v1_1.SuministroLRFacturasEmitidas;
 
 public class BodySii {
     private SuministroLRFacturasEmitidas suministroLRFacturasEmitidas;

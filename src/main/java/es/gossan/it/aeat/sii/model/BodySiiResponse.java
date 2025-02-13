@@ -1,8 +1,7 @@
 package es.gossan.it.aeat.sii.model;
 
+import es.gossan.it.aeat.sii.respuestasuministro.RespuestaLRFEmitidasType;
 import jakarta.xml.bind.annotation.XmlElement;
-
-import es.gossan.it.aeat.sii.v1_1.RespuestaLRFEmitidasType;
 
 public class BodySiiResponse {
     private RespuestaLRFEmitidasType respuestaLRFEmitidasType;

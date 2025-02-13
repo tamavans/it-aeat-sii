@@ -1,9 +1,9 @@
 package es.gossan.it.aeat.sii;
 
-import es.gossan.it.aeat.sii.v1_1.BajaLRFacturasEmitidas;
-import es.gossan.it.aeat.sii.v1_1.RespuestaLRBajaFEmitidasType;
-import es.gossan.it.aeat.sii.v1_1.RespuestaLRFEmitidasType;
-import es.gossan.it.aeat.sii.v1_1.SuministroLRFacturasEmitidas;
+import es.gossan.it.aeat.sii.respuestasuministro.RespuestaLRBajaFEmitidasType;
+import es.gossan.it.aeat.sii.respuestasuministro.RespuestaLRFEmitidasType;
+import es.gossan.it.aeat.sii.suministrolr.BajaLRFacturasEmitidas;
+import es.gossan.it.aeat.sii.suministrolr.SuministroLRFacturasEmitidas;
 
 public interface AEATService {
 
