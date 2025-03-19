@@ -7,21 +7,23 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para CausaExencionType.
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * <pre>
- * &lt;simpleType name="CausaExencionType"&gt;
- *   &lt;restriction base="{http://www.w3.org/2001/XMLSchema}string"&gt;
- *     &lt;enumeration value="E1"/&gt;
- *     &lt;enumeration value="E2"/&gt;
- *     &lt;enumeration value="E3"/&gt;
- *     &lt;enumeration value="E4"/&gt;
- *     &lt;enumeration value="E5"/&gt;
- *     &lt;enumeration value="E6"/&gt;
- *   &lt;/restriction&gt;
- * &lt;/simpleType&gt;
- * </pre>
+ * 
+ * <p>Clase Java para CausaExencionType.</p>
+ * 
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
+ * <pre>{@code
+ * <simpleType name="CausaExencionType">
+ *   <restriction base="{http://www.w3.org/2001/XMLSchema}string">
+ *     <enumeration value="E1"/>
+ *     <enumeration value="E2"/>
+ *     <enumeration value="E3"/>
+ *     <enumeration value="E4"/>
+ *     <enumeration value="E5"/>
+ *     <enumeration value="E6"/>
+ *   </restriction>
+ * </simpleType>
+ * }</pre>
  * 
  */
 @XmlType(name = "CausaExencionType")
@@ -30,7 +32,7 @@ public enum CausaExencionType {
 
 
     /**
-     * EXENTA por Art. 20 
+     * EXENTA por Art. 20
      * 
      */
     @XmlEnumValue("E1")
@@ -76,10 +78,26 @@ public enum CausaExencionType {
         value = v;
     }
 
+    /**
+     * Gets the value associated to the enum constant.
+     * 
+     * @return
+     *     The value linked to the enum.
+     */
     public String value() {
         return value;
     }
 
+    /**
+     * Gets the enum associated to the value passed as parameter.
+     * 
+     * @param v
+     *     The value to get the enum from.
+     * @return
+     *     The enum which corresponds to the value, if it exists.
+     * @throws IllegalArgumentException
+     *     If no value matches in the enum declaration.
+     */
     public static CausaExencionType fromValue(String v) {
         for (CausaExencionType c: CausaExencionType.values()) {
             if (c.value.equals(v)) {

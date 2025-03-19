@@ -8,29 +8,29 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de Informacion adicional  
+ * Datos de Informacion adicional
  * 
- * <p>Clase Java para RespuestaInfoAdicionalType complex type.
+ * <p>Clase Java para RespuestaInfoAdicionalType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaInfoAdicionalType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="EntregasIntracBienesServicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="ExportacionesYoperacAsimiladas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="OperNoSujetasoISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="OperNoSujetasReglasLocalizExcepto123" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="OperSujetasISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="OperNoSujetasReglasLocalizOSS" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="OperSujetasOSS" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaInfoAdicionalType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="EntregasIntracBienesServicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="ExportacionesYoperacAsimiladas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="OperNoSujetasoISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="OperNoSujetasReglasLocalizExcepto123" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="OperSujetasISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="OperNoSujetasReglasLocalizOSS" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="OperSujetasOSS" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */

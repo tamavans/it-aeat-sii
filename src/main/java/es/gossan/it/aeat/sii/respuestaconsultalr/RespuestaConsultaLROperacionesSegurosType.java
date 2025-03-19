@@ -10,21 +10,21 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para RespuestaConsultaLROperacionesSegurosType complex type.
+ * <p>Clase Java para RespuestaConsultaLROperacionesSegurosType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaConsultaLROperacionesSegurosType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="RegistroRespuestaConsultaLROperacionesSeguros" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaOperacionesSegurosType" maxOccurs="10000" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaConsultaLROperacionesSegurosType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType">
+ *       <sequence>
+ *         <element name="RegistroRespuestaConsultaLROperacionesSeguros" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaOperacionesSegurosType" maxOccurs="10000" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -42,28 +42,31 @@ public class RespuestaConsultaLROperacionesSegurosType
     /**
      * Gets the value of the registroRespuestaConsultaLROperacionesSeguros property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the Jakarta XML Binding object.
-     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLROperacionesSeguros property.
+     * returned list will be present inside the JAXB object.
+     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLROperacionesSeguros property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getRegistroRespuestaConsultaLROperacionesSeguros().add(newItem);
+     * getRegistroRespuestaConsultaLROperacionesSeguros().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link RegistroRespuestaConsultaOperacionesSegurosType }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the registroRespuestaConsultaLROperacionesSeguros property.
      */
     public List<RegistroRespuestaConsultaOperacionesSegurosType> getRegistroRespuestaConsultaLROperacionesSeguros() {
         if (registroRespuestaConsultaLROperacionesSeguros == null) {
-            registroRespuestaConsultaLROperacionesSeguros = new ArrayList<RegistroRespuestaConsultaOperacionesSegurosType>();
+            registroRespuestaConsultaLROperacionesSeguros = new ArrayList<>();
         }
         return this.registroRespuestaConsultaLROperacionesSeguros;
     }

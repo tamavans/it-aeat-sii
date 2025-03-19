@@ -10,21 +10,21 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para RespuestaConsultaLRBienesInversionType complex type.
+ * <p>Clase Java para RespuestaConsultaLRBienesInversionType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaConsultaLRBienesInversionType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="RegistroRespuestaConsultaLRBienesInversion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaBienesType" maxOccurs="10000" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaConsultaLRBienesInversionType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType">
+ *       <sequence>
+ *         <element name="RegistroRespuestaConsultaLRBienesInversion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaBienesType" maxOccurs="10000" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -42,28 +42,31 @@ public class RespuestaConsultaLRBienesInversionType
     /**
      * Gets the value of the registroRespuestaConsultaLRBienesInversion property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the Jakarta XML Binding object.
-     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRBienesInversion property.
+     * returned list will be present inside the JAXB object.
+     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRBienesInversion property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getRegistroRespuestaConsultaLRBienesInversion().add(newItem);
+     * getRegistroRespuestaConsultaLRBienesInversion().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link RegistroRespuestaConsultaBienesType }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the registroRespuestaConsultaLRBienesInversion property.
      */
     public List<RegistroRespuestaConsultaBienesType> getRegistroRespuestaConsultaLRBienesInversion() {
         if (registroRespuestaConsultaLRBienesInversion == null) {
-            registroRespuestaConsultaLRBienesInversion = new ArrayList<RegistroRespuestaConsultaBienesType>();
+            registroRespuestaConsultaLRBienesInversion = new ArrayList<>();
         }
         return this.registroRespuestaConsultaLRBienesInversion;
     }

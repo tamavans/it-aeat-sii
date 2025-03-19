@@ -12,25 +12,25 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Apunte correspondiente al libro de operaciones intracomunitarias. 
+ * Apunte correspondiente al libro de operaciones intracomunitarias.
  * 
- * <p>Clase Java para LROperacionIntracomunitariaType complex type.
+ * <p>Clase Java para LROperacionIntracomunitariaType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="LROperacionIntracomunitariaType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaComunitariaType"/&gt;
- *         &lt;element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/&gt;
- *         &lt;element name="OperacionIntracomunitaria" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}OperacionIntracomunitariaType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="LROperacionIntracomunitariaType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii">
+ *       <sequence>
+ *         <element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaComunitariaType"/>
+ *         <element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/>
+ *         <element name="OperacionIntracomunitaria" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}OperacionIntracomunitariaType"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -46,8 +46,16 @@ public class LROperacionIntracomunitariaType
 
     @XmlElement(name = "IDFactura", required = true)
     protected IDFacturaComunitariaType idFactura;
+    /**
+     * Contraparte de la operación. Cliente en facturas emitidas. Proveedor en facturas recibidas.
+     * 
+     */
     @XmlElement(name = "Contraparte", required = true)
     protected PersonaFisicaJuridicaType contraparte;
+    /**
+     * Apunte correspondiente al libro de operaciones intracomunitarias.
+     * 
+     */
     @XmlElement(name = "OperacionIntracomunitaria", required = true)
     protected OperacionIntracomunitariaType operacionIntracomunitaria;
 
@@ -76,7 +84,7 @@ public class LROperacionIntracomunitariaType
     }
 
     /**
-     * Obtiene el valor de la propiedad contraparte.
+     * Contraparte de la operación. Cliente en facturas emitidas. Proveedor en facturas recibidas.
      * 
      * @return
      *     possible object is
@@ -94,13 +102,14 @@ public class LROperacionIntracomunitariaType
      *     allowed object is
      *     {@link PersonaFisicaJuridicaType }
      *     
+     * @see #getContraparte()
      */
     public void setContraparte(PersonaFisicaJuridicaType value) {
         this.contraparte = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad operacionIntracomunitaria.
+     * Apunte correspondiente al libro de operaciones intracomunitarias.
      * 
      * @return
      *     possible object is
@@ -118,6 +127,7 @@ public class LROperacionIntracomunitariaType
      *     allowed object is
      *     {@link OperacionIntracomunitariaType }
      *     
+     * @see #getOperacionIntracomunitaria()
      */
     public void setOperacionIntracomunitaria(OperacionIntracomunitariaType value) {
         this.operacionIntracomunitaria = value;

@@ -8,24 +8,24 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de contexto de un suministro sin especificar el tipo de comunicacion 
+ * Datos de contexto de un suministro sin especificar el tipo de comunicacion
  * 
- * <p>Clase Java para CabeceraConsultaSii complex type.
+ * <p>Clase Java para CabeceraConsultaSii complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="CabeceraConsultaSii"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/&gt;
- *         &lt;element name="Titular" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="CabeceraConsultaSii">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/>
+ *         <element name="Titular" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -38,6 +38,10 @@ public class CabeceraConsultaSii {
 
     @XmlElement(name = "IDVersionSii", required = true)
     protected String idVersionSii;
+    /**
+     * Titular de los libros de registro que suministra la información
+     * 
+     */
     @XmlElement(name = "Titular", required = true)
     protected PersonaFisicaJuridicaUnicaESType titular;
 
@@ -66,7 +70,7 @@ public class CabeceraConsultaSii {
     }
 
     /**
-     * Obtiene el valor de la propiedad titular.
+     * Titular de los libros de registro que suministra la información
      * 
      * @return
      *     possible object is
@@ -84,6 +88,7 @@ public class CabeceraConsultaSii {
      *     allowed object is
      *     {@link PersonaFisicaJuridicaUnicaESType }
      *     
+     * @see #getTitular()
      */
     public void setTitular(PersonaFisicaJuridicaUnicaESType value) {
         this.titular = value;

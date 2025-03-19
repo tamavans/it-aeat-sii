@@ -11,25 +11,25 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Apunte correspondiente a importes agencias viajes. 
+ * Apunte correspondiente a importes agencias viajes.
  * 
- * <p>Clase Java para LRAgenciasViajesType complex type.
+ * <p>Clase Java para LRAgenciasViajesType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="LRAgenciasViajesType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/&gt;
- *         &lt;element name="ImporteTotal" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn12.2Type"/&gt;
- *         &lt;element name="EntidadSucedida" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="LRAgenciasViajesType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii">
+ *       <sequence>
+ *         <element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/>
+ *         <element name="ImporteTotal" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn12.2Type"/>
+ *         <element name="EntidadSucedida" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -43,6 +43,10 @@ public class LRAgenciasViajesType
     extends RegistroSii
 {
 
+    /**
+     * Contraparte de la operación. Cliente en facturas emitidas. Proveedor en facturas recibidas.
+     * 
+     */
     @XmlElement(name = "Contraparte", required = true)
     protected PersonaFisicaJuridicaType contraparte;
     @XmlElement(name = "ImporteTotal", required = true)
@@ -51,7 +55,7 @@ public class LRAgenciasViajesType
     protected PersonaFisicaJuridicaUnicaESType entidadSucedida;
 
     /**
-     * Obtiene el valor de la propiedad contraparte.
+     * Contraparte de la operación. Cliente en facturas emitidas. Proveedor en facturas recibidas.
      * 
      * @return
      *     possible object is
@@ -69,6 +73,7 @@ public class LRAgenciasViajesType
      *     allowed object is
      *     {@link PersonaFisicaJuridicaType }
      *     
+     * @see #getContraparte()
      */
     public void setContraparte(PersonaFisicaJuridicaType value) {
         this.contraparte = value;

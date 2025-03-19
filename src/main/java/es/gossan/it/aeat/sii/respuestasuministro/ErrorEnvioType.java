@@ -7,19 +7,21 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para ErrorEnvioType.
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * <pre>
- * &lt;simpleType name="ErrorEnvioType"&gt;
- *   &lt;restriction base="{http://www.w3.org/2001/XMLSchema}string"&gt;
- *     &lt;enumeration value="ERR01"/&gt;
- *     &lt;enumeration value="ERR03"/&gt;
- *     &lt;enumeration value="ERR04"/&gt;
- *     &lt;enumeration value="ERR05"/&gt;
- *   &lt;/restriction&gt;
- * &lt;/simpleType&gt;
- * </pre>
+ * 
+ * <p>Clase Java para ErrorEnvioType.</p>
+ * 
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
+ * <pre>{@code
+ * <simpleType name="ErrorEnvioType">
+ *   <restriction base="{http://www.w3.org/2001/XMLSchema}string">
+ *     <enumeration value="ERR01"/>
+ *     <enumeration value="ERR03"/>
+ *     <enumeration value="ERR04"/>
+ *     <enumeration value="ERR05"/>
+ *   </restriction>
+ * </simpleType>
+ * }</pre>
  * 
  */
 @XmlType(name = "ErrorEnvioType")
@@ -60,10 +62,26 @@ public enum ErrorEnvioType {
         value = v;
     }
 
+    /**
+     * Gets the value associated to the enum constant.
+     * 
+     * @return
+     *     The value linked to the enum.
+     */
     public String value() {
         return value;
     }
 
+    /**
+     * Gets the enum associated to the value passed as parameter.
+     * 
+     * @param v
+     *     The value to get the enum from.
+     * @return
+     *     The enum which corresponds to the value, if it exists.
+     * @throws IllegalArgumentException
+     *     If no value matches in the enum declaration.
+     */
     public static ErrorEnvioType fromValue(String v) {
         for (ErrorEnvioType c: ErrorEnvioType.values()) {
             if (c.value.equals(v)) {

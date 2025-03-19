@@ -8,7 +8,7 @@ import jakarta.xml.bind.annotation.XmlRegistry;
  * This object contains factory methods for each 
  * Java content interface and Java element interface 
  * generated in the es.gossan.it.aeat.sii.suministroinformacion package. 
- * <p>An ObjectFactory allows you to programatically 
+ * <p>An ObjectFactory allows you to programmatically 
  * construct new instances of the Java representation 
  * for XML content. The Java representation of XML 
  * content can consist of schema derived interfaces 
@@ -32,6 +32,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RegistroSii }
      * 
+     * @return
+     *     the new instance of {@link RegistroSii }
      */
     public RegistroSii createRegistroSii() {
         return new RegistroSii();
@@ -40,6 +42,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RegistroSiiImputacion }
      * 
+     * @return
+     *     the new instance of {@link RegistroSiiImputacion }
      */
     public RegistroSiiImputacion createRegistroSiiImputacion() {
         return new RegistroSiiImputacion();
@@ -48,6 +52,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaPrestacionType }
      * 
+     * @return
+     *     the new instance of {@link SujetaPrestacionType }
      */
     public SujetaPrestacionType createSujetaPrestacionType() {
         return new SujetaPrestacionType();
@@ -56,6 +62,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaPrestacionType.NoExenta }
      * 
+     * @return
+     *     the new instance of {@link SujetaPrestacionType.NoExenta }
      */
     public SujetaPrestacionType.NoExenta createSujetaPrestacionTypeNoExenta() {
         return new SujetaPrestacionType.NoExenta();
@@ -64,6 +72,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaType }
      * 
+     * @return
+     *     the new instance of {@link SujetaType }
      */
     public SujetaType createSujetaType() {
         return new SujetaType();
@@ -72,6 +82,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaType.NoExenta }
      * 
+     * @return
+     *     the new instance of {@link SujetaType.NoExenta }
      */
     public SujetaType.NoExenta createSujetaTypeNoExenta() {
         return new SujetaType.NoExenta();
@@ -80,6 +92,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaType }
      * 
+     * @return
+     *     the new instance of {@link FacturaType }
      */
     public FacturaType createFacturaType() {
         return new FacturaType();
@@ -88,6 +102,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DesgloseFacturaRecibidasType }
      * 
+     * @return
+     *     the new instance of {@link DesgloseFacturaRecibidasType }
      */
     public DesgloseFacturaRecibidasType createDesgloseFacturaRecibidasType() {
         return new DesgloseFacturaRecibidasType();
@@ -96,6 +112,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaExpedidaType }
      * 
+     * @return
+     *     the new instance of {@link FacturaExpedidaType }
      */
     public FacturaExpedidaType createFacturaExpedidaType() {
         return new FacturaExpedidaType();
@@ -104,6 +122,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaNombreBCType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaNombreBCType }
      */
     public IDFacturaRecibidaNombreBCType createIDFacturaRecibidaNombreBCType() {
         return new IDFacturaRecibidaNombreBCType();
@@ -112,6 +132,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaNombreType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaNombreType }
      */
     public IDFacturaRecibidaNombreType createIDFacturaRecibidaNombreType() {
         return new IDFacturaRecibidaNombreType();
@@ -120,6 +142,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaType }
      */
     public IDFacturaRecibidaType createIDFacturaRecibidaType() {
         return new IDFacturaRecibidaType();
@@ -128,6 +152,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaExpedidaType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaExpedidaType }
      */
     public IDFacturaExpedidaType createIDFacturaExpedidaType() {
         return new IDFacturaExpedidaType();
@@ -136,6 +162,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaExpedidaBCType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaExpedidaBCType }
      */
     public IDFacturaExpedidaBCType createIDFacturaExpedidaBCType() {
         return new IDFacturaExpedidaBCType();
@@ -144,6 +172,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaConsulta1Type }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaConsulta1Type }
      */
     public IDFacturaConsulta1Type createIDFacturaConsulta1Type() {
         return new IDFacturaConsulta1Type();
@@ -152,6 +182,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionBienType }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionBienType }
      */
     public ClavePaginacionBienType createClavePaginacionBienType() {
         return new ClavePaginacionBienType();
@@ -160,6 +192,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionClienteType }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionClienteType }
      */
     public ClavePaginacionClienteType createClavePaginacionClienteType() {
         return new ClavePaginacionClienteType();
@@ -168,6 +202,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionProveedorType }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionProveedorType }
      */
     public ClavePaginacionProveedorType createClavePaginacionProveedorType() {
         return new ClavePaginacionProveedorType();
@@ -176,6 +212,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaImputacionType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaImputacionType }
      */
     public IDFacturaImputacionType createIDFacturaImputacionType() {
         return new IDFacturaImputacionType();
@@ -184,6 +222,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaComunitariaType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaComunitariaType }
      */
     public IDFacturaComunitariaType createIDFacturaComunitariaType() {
         return new IDFacturaComunitariaType();
@@ -192,6 +232,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SuministroInformacion }
      * 
+     * @return
+     *     the new instance of {@link SuministroInformacion }
      */
     public SuministroInformacion createSuministroInformacion() {
         return new SuministroInformacion();
@@ -200,6 +242,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SuministroInformacionBaja }
      * 
+     * @return
+     *     the new instance of {@link SuministroInformacionBaja }
      */
     public SuministroInformacionBaja createSuministroInformacionBaja() {
         return new SuministroInformacionBaja();
@@ -208,6 +252,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SuministroInformacionCobrosPagos }
      * 
+     * @return
+     *     the new instance of {@link SuministroInformacionCobrosPagos }
      */
     public SuministroInformacionCobrosPagos createSuministroInformacionCobrosPagos() {
         return new SuministroInformacionCobrosPagos();
@@ -216,6 +262,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SuministroInformacionInmuebles }
      * 
+     * @return
+     *     the new instance of {@link SuministroInformacionInmuebles }
      */
     public SuministroInformacionInmuebles createSuministroInformacionInmuebles() {
         return new SuministroInformacionInmuebles();
@@ -224,6 +272,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ConsultaInformacion }
      * 
+     * @return
+     *     the new instance of {@link ConsultaInformacion }
      */
     public ConsultaInformacion createConsultaInformacion() {
         return new ConsultaInformacion();
@@ -232,6 +282,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ConsultaInformacionCliente }
      * 
+     * @return
+     *     the new instance of {@link ConsultaInformacionCliente }
      */
     public ConsultaInformacionCliente createConsultaInformacionCliente() {
         return new ConsultaInformacionCliente();
@@ -240,6 +292,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ConsultaInformacionProveedor }
      * 
+     * @return
+     *     the new instance of {@link ConsultaInformacionProveedor }
      */
     public ConsultaInformacionProveedor createConsultaInformacionProveedor() {
         return new ConsultaInformacionProveedor();
@@ -248,6 +302,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraSii }
      * 
+     * @return
+     *     the new instance of {@link CabeceraSii }
      */
     public CabeceraSii createCabeceraSii() {
         return new CabeceraSii();
@@ -256,6 +312,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraSiiBaja }
      * 
+     * @return
+     *     the new instance of {@link CabeceraSiiBaja }
      */
     public CabeceraSiiBaja createCabeceraSiiBaja() {
         return new CabeceraSiiBaja();
@@ -264,6 +322,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraSiiCobrosPagos }
      * 
+     * @return
+     *     the new instance of {@link CabeceraSiiCobrosPagos }
      */
     public CabeceraSiiCobrosPagos createCabeceraSiiCobrosPagos() {
         return new CabeceraSiiCobrosPagos();
@@ -272,6 +332,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DatosPresentacionType }
      * 
+     * @return
+     *     the new instance of {@link DatosPresentacionType }
      */
     public DatosPresentacionType createDatosPresentacionType() {
         return new DatosPresentacionType();
@@ -280,6 +342,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DatosPresentacion2Type }
      * 
+     * @return
+     *     the new instance of {@link DatosPresentacion2Type }
      */
     public DatosPresentacion2Type createDatosPresentacion2Type() {
         return new DatosPresentacion2Type();
@@ -288,6 +352,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraConsultaSii }
      * 
+     * @return
+     *     the new instance of {@link CabeceraConsultaSii }
      */
     public CabeceraConsultaSii createCabeceraConsultaSii() {
         return new CabeceraConsultaSii();
@@ -296,6 +362,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraConsultaSiiCliente }
      * 
+     * @return
+     *     the new instance of {@link CabeceraConsultaSiiCliente }
      */
     public CabeceraConsultaSiiCliente createCabeceraConsultaSiiCliente() {
         return new CabeceraConsultaSiiCliente();
@@ -304,6 +372,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CabeceraConsultaSiiProveedor }
      * 
+     * @return
+     *     the new instance of {@link CabeceraConsultaSiiProveedor }
      */
     public CabeceraConsultaSiiProveedor createCabeceraConsultaSiiProveedor() {
         return new CabeceraConsultaSiiProveedor();
@@ -312,6 +382,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link OperacionIntracomunitariaType }
      * 
+     * @return
+     *     the new instance of {@link OperacionIntracomunitariaType }
      */
     public OperacionIntracomunitariaType createOperacionIntracomunitariaType() {
         return new OperacionIntracomunitariaType();
@@ -320,6 +392,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link BienDeInversionType }
      * 
+     * @return
+     *     the new instance of {@link BienDeInversionType }
      */
     public BienDeInversionType createBienDeInversionType() {
         return new BienDeInversionType();
@@ -328,6 +402,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaConsulta2Type }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaConsulta2Type }
      */
     public IDFacturaConsulta2Type createIDFacturaConsulta2Type() {
         return new IDFacturaConsulta2Type();
@@ -336,6 +412,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaARType }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaARType }
      */
     public IDFacturaARType createIDFacturaARType() {
         return new IDFacturaARType();
@@ -344,6 +422,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaRecibidaType }
      * 
+     * @return
+     *     the new instance of {@link FacturaRecibidaType }
      */
     public FacturaRecibidaType createFacturaRecibidaType() {
         return new FacturaRecibidaType();
@@ -352,6 +432,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link CobrosType }
      * 
+     * @return
+     *     the new instance of {@link CobrosType }
      */
     public CobrosType createCobrosType() {
         return new CobrosType();
@@ -360,6 +442,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link PagosType }
      * 
+     * @return
+     *     the new instance of {@link PagosType }
      */
     public PagosType createPagosType() {
         return new PagosType();
@@ -368,6 +452,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DetalleIVAEmitidaType }
      * 
+     * @return
+     *     the new instance of {@link DetalleIVAEmitidaType }
      */
     public DetalleIVAEmitidaType createDetalleIVAEmitidaType() {
         return new DetalleIVAEmitidaType();
@@ -376,6 +462,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DetalleExentaType }
      * 
+     * @return
+     *     the new instance of {@link DetalleExentaType }
      */
     public DetalleExentaType createDetalleExentaType() {
         return new DetalleExentaType();
@@ -384,6 +472,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DetalleIVARecibida2Type }
      * 
+     * @return
+     *     the new instance of {@link DetalleIVARecibida2Type }
      */
     public DetalleIVARecibida2Type createDetalleIVARecibida2Type() {
         return new DetalleIVARecibida2Type();
@@ -392,6 +482,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DetalleIVAEmitidaPrestacionType }
      * 
+     * @return
+     *     the new instance of {@link DetalleIVAEmitidaPrestacionType }
      */
     public DetalleIVAEmitidaPrestacionType createDetalleIVAEmitidaPrestacionType() {
         return new DetalleIVAEmitidaPrestacionType();
@@ -400,6 +492,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DetalleIVARecibidaType }
      * 
+     * @return
+     *     the new instance of {@link DetalleIVARecibidaType }
      */
     public DetalleIVARecibidaType createDetalleIVARecibidaType() {
         return new DetalleIVARecibidaType();
@@ -408,6 +502,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DesgloseRectificacionType }
      * 
+     * @return
+     *     the new instance of {@link DesgloseRectificacionType }
      */
     public DesgloseRectificacionType createDesgloseRectificacionType() {
         return new DesgloseRectificacionType();
@@ -416,6 +512,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link AduanasType }
      * 
+     * @return
+     *     the new instance of {@link AduanasType }
      */
     public AduanasType createAduanasType() {
         return new AduanasType();
@@ -424,6 +522,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DatosInmuebleType }
      * 
+     * @return
+     *     the new instance of {@link DatosInmuebleType }
      */
     public DatosInmuebleType createDatosInmuebleType() {
         return new DatosInmuebleType();
@@ -432,6 +532,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DatosPagoCobroType }
      * 
+     * @return
+     *     the new instance of {@link DatosPagoCobroType }
      */
     public DatosPagoCobroType createDatosPagoCobroType() {
         return new DatosPagoCobroType();
@@ -440,6 +542,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link PersonaFisicaJuridicaESType }
      * 
+     * @return
+     *     the new instance of {@link PersonaFisicaJuridicaESType }
      */
     public PersonaFisicaJuridicaESType createPersonaFisicaJuridicaESType() {
         return new PersonaFisicaJuridicaESType();
@@ -448,6 +552,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link PersonaFisicaJuridicaUnicaESType }
      * 
+     * @return
+     *     the new instance of {@link PersonaFisicaJuridicaUnicaESType }
      */
     public PersonaFisicaJuridicaUnicaESType createPersonaFisicaJuridicaUnicaESType() {
         return new PersonaFisicaJuridicaUnicaESType();
@@ -456,6 +562,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link PersonaFisicaJuridicaType }
      * 
+     * @return
+     *     the new instance of {@link PersonaFisicaJuridicaType }
      */
     public PersonaFisicaJuridicaType createPersonaFisicaJuridicaType() {
         return new PersonaFisicaJuridicaType();
@@ -464,6 +572,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ContraparteConsultaType }
      * 
+     * @return
+     *     the new instance of {@link ContraparteConsultaType }
      */
     public ContraparteConsultaType createContraparteConsultaType() {
         return new ContraparteConsultaType();
@@ -472,6 +582,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDOtroType }
      * 
+     * @return
+     *     the new instance of {@link IDOtroType }
      */
     public IDOtroType createIDOtroType() {
         return new IDOtroType();
@@ -480,6 +592,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link TipoConDesgloseType }
      * 
+     * @return
+     *     the new instance of {@link TipoConDesgloseType }
      */
     public TipoConDesgloseType createTipoConDesgloseType() {
         return new TipoConDesgloseType();
@@ -488,6 +602,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link TipoSinDesgloseType }
      * 
+     * @return
+     *     the new instance of {@link TipoSinDesgloseType }
      */
     public TipoSinDesgloseType createTipoSinDesgloseType() {
         return new TipoSinDesgloseType();
@@ -496,6 +612,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link TipoSinDesglosePrestacionType }
      * 
+     * @return
+     *     the new instance of {@link TipoSinDesglosePrestacionType }
      */
     public TipoSinDesglosePrestacionType createTipoSinDesglosePrestacionType() {
         return new TipoSinDesglosePrestacionType();
@@ -504,6 +622,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link NoSujetaType }
      * 
+     * @return
+     *     the new instance of {@link NoSujetaType }
      */
     public NoSujetaType createNoSujetaType() {
         return new NoSujetaType();
@@ -512,6 +632,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IdRegistroExpInicialType }
      * 
+     * @return
+     *     the new instance of {@link IdRegistroExpInicialType }
      */
     public IdRegistroExpInicialType createIdRegistroExpInicialType() {
         return new IdRegistroExpInicialType();
@@ -520,6 +642,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DepositoType }
      * 
+     * @return
+     *     the new instance of {@link DepositoType }
      */
     public DepositoType createDepositoType() {
         return new DepositoType();
@@ -528,6 +652,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link VentaBienesConsignaType }
      * 
+     * @return
+     *     the new instance of {@link VentaBienesConsignaType }
      */
     public VentaBienesConsignaType createVentaBienesConsignaType() {
         return new VentaBienesConsignaType();
@@ -536,6 +662,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link InfoExpedicionRecepcionType }
      * 
+     * @return
+     *     the new instance of {@link InfoExpedicionRecepcionType }
      */
     public InfoExpedicionRecepcionType createInfoExpedicionRecepcionType() {
         return new InfoExpedicionRecepcionType();
@@ -544,6 +672,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IdRegistroDeclaradoType }
      * 
+     * @return
+     *     the new instance of {@link IdRegistroDeclaradoType }
      */
     public IdRegistroDeclaradoType createIdRegistroDeclaradoType() {
         return new IdRegistroDeclaradoType();
@@ -552,6 +682,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DestinoFinalExpedRecepType }
      * 
+     * @return
+     *     the new instance of {@link DestinoFinalExpedRecepType }
      */
     public DestinoFinalExpedRecepType createDestinoFinalExpedRecepType() {
         return new DestinoFinalExpedRecepType();
@@ -560,6 +692,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RangoFechaPresentacionType }
      * 
+     * @return
+     *     the new instance of {@link RangoFechaPresentacionType }
      */
     public RangoFechaPresentacionType createRangoFechaPresentacionType() {
         return new RangoFechaPresentacionType();
@@ -568,6 +702,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RangoFechaType }
      * 
+     * @return
+     *     the new instance of {@link RangoFechaType }
      */
     public RangoFechaType createRangoFechaType() {
         return new RangoFechaType();
@@ -576,6 +712,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RegistroDuplicadoType }
      * 
+     * @return
+     *     the new instance of {@link RegistroDuplicadoType }
      */
     public RegistroDuplicadoType createRegistroDuplicadoType() {
         return new RegistroDuplicadoType();
@@ -584,6 +722,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RegistroSii.PeriodoLiquidacion }
      * 
+     * @return
+     *     the new instance of {@link RegistroSii.PeriodoLiquidacion }
      */
     public RegistroSii.PeriodoLiquidacion createRegistroSiiPeriodoLiquidacion() {
         return new RegistroSii.PeriodoLiquidacion();
@@ -592,6 +732,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link RegistroSiiImputacion.PeriodoImputacion }
      * 
+     * @return
+     *     the new instance of {@link RegistroSiiImputacion.PeriodoImputacion }
      */
     public RegistroSiiImputacion.PeriodoImputacion createRegistroSiiImputacionPeriodoImputacion() {
         return new RegistroSiiImputacion.PeriodoImputacion();
@@ -600,6 +742,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaPrestacionType.Exenta }
      * 
+     * @return
+     *     the new instance of {@link SujetaPrestacionType.Exenta }
      */
     public SujetaPrestacionType.Exenta createSujetaPrestacionTypeExenta() {
         return new SujetaPrestacionType.Exenta();
@@ -608,6 +752,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaPrestacionType.NoExenta.DesgloseIVA }
      * 
+     * @return
+     *     the new instance of {@link SujetaPrestacionType.NoExenta.DesgloseIVA }
      */
     public SujetaPrestacionType.NoExenta.DesgloseIVA createSujetaPrestacionTypeNoExentaDesgloseIVA() {
         return new SujetaPrestacionType.NoExenta.DesgloseIVA();
@@ -616,6 +762,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaType.Exenta }
      * 
+     * @return
+     *     the new instance of {@link SujetaType.Exenta }
      */
     public SujetaType.Exenta createSujetaTypeExenta() {
         return new SujetaType.Exenta();
@@ -624,6 +772,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link SujetaType.NoExenta.DesgloseIVA }
      * 
+     * @return
+     *     the new instance of {@link SujetaType.NoExenta.DesgloseIVA }
      */
     public SujetaType.NoExenta.DesgloseIVA createSujetaTypeNoExentaDesgloseIVA() {
         return new SujetaType.NoExenta.DesgloseIVA();
@@ -632,6 +782,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaType.FacturasAgrupadas }
      * 
+     * @return
+     *     the new instance of {@link FacturaType.FacturasAgrupadas }
      */
     public FacturaType.FacturasAgrupadas createFacturaTypeFacturasAgrupadas() {
         return new FacturaType.FacturasAgrupadas();
@@ -640,6 +792,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaType.FacturasRectificadas }
      * 
+     * @return
+     *     the new instance of {@link FacturaType.FacturasRectificadas }
      */
     public FacturaType.FacturasRectificadas createFacturaTypeFacturasRectificadas() {
         return new FacturaType.FacturasRectificadas();
@@ -648,6 +802,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DesgloseFacturaRecibidasType.InversionSujetoPasivo }
      * 
+     * @return
+     *     the new instance of {@link DesgloseFacturaRecibidasType.InversionSujetoPasivo }
      */
     public DesgloseFacturaRecibidasType.InversionSujetoPasivo createDesgloseFacturaRecibidasTypeInversionSujetoPasivo() {
         return new DesgloseFacturaRecibidasType.InversionSujetoPasivo();
@@ -656,6 +812,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link DesgloseFacturaRecibidasType.DesgloseIVA }
      * 
+     * @return
+     *     the new instance of {@link DesgloseFacturaRecibidasType.DesgloseIVA }
      */
     public DesgloseFacturaRecibidasType.DesgloseIVA createDesgloseFacturaRecibidasTypeDesgloseIVA() {
         return new DesgloseFacturaRecibidasType.DesgloseIVA();
@@ -664,6 +822,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaExpedidaType.DatosInmueble }
      * 
+     * @return
+     *     the new instance of {@link FacturaExpedidaType.DatosInmueble }
      */
     public FacturaExpedidaType.DatosInmueble createFacturaExpedidaTypeDatosInmueble() {
         return new FacturaExpedidaType.DatosInmueble();
@@ -672,6 +832,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link FacturaExpedidaType.TipoDesglose }
      * 
+     * @return
+     *     the new instance of {@link FacturaExpedidaType.TipoDesglose }
      */
     public FacturaExpedidaType.TipoDesglose createFacturaExpedidaTypeTipoDesglose() {
         return new FacturaExpedidaType.TipoDesglose();
@@ -680,6 +842,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaNombreBCType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaNombreBCType.IDEmisorFactura }
      */
     public IDFacturaRecibidaNombreBCType.IDEmisorFactura createIDFacturaRecibidaNombreBCTypeIDEmisorFactura() {
         return new IDFacturaRecibidaNombreBCType.IDEmisorFactura();
@@ -688,6 +852,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaNombreType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaNombreType.IDEmisorFactura }
      */
     public IDFacturaRecibidaNombreType.IDEmisorFactura createIDFacturaRecibidaNombreTypeIDEmisorFactura() {
         return new IDFacturaRecibidaNombreType.IDEmisorFactura();
@@ -696,6 +862,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaRecibidaType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaRecibidaType.IDEmisorFactura }
      */
     public IDFacturaRecibidaType.IDEmisorFactura createIDFacturaRecibidaTypeIDEmisorFactura() {
         return new IDFacturaRecibidaType.IDEmisorFactura();
@@ -704,6 +872,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaExpedidaType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaExpedidaType.IDEmisorFactura }
      */
     public IDFacturaExpedidaType.IDEmisorFactura createIDFacturaExpedidaTypeIDEmisorFactura() {
         return new IDFacturaExpedidaType.IDEmisorFactura();
@@ -712,6 +882,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaExpedidaBCType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaExpedidaBCType.IDEmisorFactura }
      */
     public IDFacturaExpedidaBCType.IDEmisorFactura createIDFacturaExpedidaBCTypeIDEmisorFactura() {
         return new IDFacturaExpedidaBCType.IDEmisorFactura();
@@ -720,6 +892,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaConsulta1Type.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaConsulta1Type.IDEmisorFactura }
      */
     public IDFacturaConsulta1Type.IDEmisorFactura createIDFacturaConsulta1TypeIDEmisorFactura() {
         return new IDFacturaConsulta1Type.IDEmisorFactura();
@@ -728,6 +902,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionBienType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionBienType.IDEmisorFactura }
      */
     public ClavePaginacionBienType.IDEmisorFactura createClavePaginacionBienTypeIDEmisorFactura() {
         return new ClavePaginacionBienType.IDEmisorFactura();
@@ -736,6 +912,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionClienteType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionClienteType.IDEmisorFactura }
      */
     public ClavePaginacionClienteType.IDEmisorFactura createClavePaginacionClienteTypeIDEmisorFactura() {
         return new ClavePaginacionClienteType.IDEmisorFactura();
@@ -744,6 +922,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link ClavePaginacionProveedorType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link ClavePaginacionProveedorType.IDEmisorFactura }
      */
     public ClavePaginacionProveedorType.IDEmisorFactura createClavePaginacionProveedorTypeIDEmisorFactura() {
         return new ClavePaginacionProveedorType.IDEmisorFactura();
@@ -752,6 +932,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaImputacionType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaImputacionType.IDEmisorFactura }
      */
     public IDFacturaImputacionType.IDEmisorFactura createIDFacturaImputacionTypeIDEmisorFactura() {
         return new IDFacturaImputacionType.IDEmisorFactura();
@@ -760,6 +942,8 @@ public class ObjectFactory {
     /**
      * Create an instance of {@link IDFacturaComunitariaType.IDEmisorFactura }
      * 
+     * @return
+     *     the new instance of {@link IDFacturaComunitariaType.IDEmisorFactura }
      */
     public IDFacturaComunitariaType.IDEmisorFactura createIDFacturaComunitariaTypeIDEmisorFactura() {
         return new IDFacturaComunitariaType.IDEmisorFactura();

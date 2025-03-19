@@ -10,23 +10,23 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Respuesta a un envío Sii para venta de bienes en consigna
+ * Respuesta a un envío Sii para venta de bienes en consigna
  * 
- * <p>Clase Java para RespuestaLRVentaBienesConsignaType complex type.
+ * <p>Clase Java para RespuestaLRVentaBienesConsignaType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaLRVentaBienesConsignaType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}RespuestaComunAltaType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="RespuestaLinea" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}RespuestaVentaBienesConsignaType" maxOccurs="10000" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaLRVentaBienesConsignaType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}RespuestaComunAltaType">
+ *       <sequence>
+ *         <element name="RespuestaLinea" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}RespuestaVentaBienesConsignaType" maxOccurs="10000" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -38,34 +38,43 @@ public class RespuestaLRVentaBienesConsignaType
     extends RespuestaComunAltaType
 {
 
+    /**
+     * Estado detallado de cada línea del suministro.
+     * 
+     */
     @XmlElement(name = "RespuestaLinea")
     protected List<RespuestaVentaBienesConsignaType> respuestaLinea;
 
     /**
+     * Estado detallado de cada línea del suministro.
+     * 
      * Gets the value of the respuestaLinea property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the Jakarta XML Binding object.
-     * This is why there is not a <CODE>set</CODE> method for the respuestaLinea property.
+     * returned list will be present inside the JAXB object.
+     * This is why there is not a <CODE>set</CODE> method for the respuestaLinea property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getRespuestaLinea().add(newItem);
+     * getRespuestaLinea().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link RespuestaVentaBienesConsignaType }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the respuestaLinea property.
      */
     public List<RespuestaVentaBienesConsignaType> getRespuestaLinea() {
         if (respuestaLinea == null) {
-            respuestaLinea = new ArrayList<RespuestaVentaBienesConsignaType>();
+            respuestaLinea = new ArrayList<>();
         }
         return this.respuestaLinea;
     }

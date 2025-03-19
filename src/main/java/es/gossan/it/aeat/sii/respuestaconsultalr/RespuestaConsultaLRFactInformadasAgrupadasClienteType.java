@@ -10,21 +10,21 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para RespuestaConsultaLRFactInformadasAgrupadasClienteType complex type.
+ * <p>Clase Java para RespuestaConsultaLRFactInformadasAgrupadasClienteType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaConsultaLRFactInformadasAgrupadasClienteType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasAgrupadasClienteType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="RegistroRespuestaConsultaLRFactInformadasAgrupadasCliente" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaFactInformadasAgrupadasClienteType" maxOccurs="10000" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaConsultaLRFactInformadasAgrupadasClienteType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasAgrupadasClienteType">
+ *       <sequence>
+ *         <element name="RegistroRespuestaConsultaLRFactInformadasAgrupadasCliente" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaFactInformadasAgrupadasClienteType" maxOccurs="10000" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -42,28 +42,31 @@ public class RespuestaConsultaLRFactInformadasAgrupadasClienteType
     /**
      * Gets the value of the registroRespuestaConsultaLRFactInformadasAgrupadasCliente property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the Jakarta XML Binding object.
-     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRFactInformadasAgrupadasCliente property.
+     * returned list will be present inside the JAXB object.
+     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRFactInformadasAgrupadasCliente property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getRegistroRespuestaConsultaLRFactInformadasAgrupadasCliente().add(newItem);
+     * getRegistroRespuestaConsultaLRFactInformadasAgrupadasCliente().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link RegistroRespuestaConsultaFactInformadasAgrupadasClienteType }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the registroRespuestaConsultaLRFactInformadasAgrupadasCliente property.
      */
     public List<RegistroRespuestaConsultaFactInformadasAgrupadasClienteType> getRegistroRespuestaConsultaLRFactInformadasAgrupadasCliente() {
         if (registroRespuestaConsultaLRFactInformadasAgrupadasCliente == null) {
-            registroRespuestaConsultaLRFactInformadasAgrupadasCliente = new ArrayList<RegistroRespuestaConsultaFactInformadasAgrupadasClienteType>();
+            registroRespuestaConsultaLRFactInformadasAgrupadasCliente = new ArrayList<>();
         }
         return this.registroRespuestaConsultaLRFactInformadasAgrupadasCliente;
     }

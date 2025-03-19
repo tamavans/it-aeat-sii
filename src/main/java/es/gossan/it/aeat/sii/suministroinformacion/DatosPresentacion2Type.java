@@ -8,23 +8,23 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para DatosPresentacion2Type complex type.
+ * <p>Clase Java para DatosPresentacion2Type complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="DatosPresentacion2Type"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="NIFPresentador" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/&gt;
- *         &lt;element name="TimestampPresentacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}Timestamp"/&gt;
- *         &lt;element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="DatosPresentacion2Type">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="NIFPresentador" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/>
+ *         <element name="TimestampPresentacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}Timestamp"/>
+ *         <element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -40,6 +40,10 @@ public class DatosPresentacion2Type {
     protected String nifPresentador;
     @XmlElement(name = "TimestampPresentacion", required = true)
     protected String timestampPresentacion;
+    /**
+     * CSV asociado al registro
+     * 
+     */
     @XmlElement(name = "CSV")
     protected String csv;
 
@@ -92,7 +96,7 @@ public class DatosPresentacion2Type {
     }
 
     /**
-     * Obtiene el valor de la propiedad csv.
+     * CSV asociado al registro
      * 
      * @return
      *     possible object is
@@ -110,6 +114,7 @@ public class DatosPresentacion2Type {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getCSV()
      */
     public void setCSV(String value) {
         this.csv = value;

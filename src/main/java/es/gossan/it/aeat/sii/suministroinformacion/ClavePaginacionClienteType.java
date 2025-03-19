@@ -8,37 +8,37 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Clave Paginacion de la consulta de facturas informadas por el cliente 
+ * Clave Paginacion de la consulta de facturas informadas por el cliente
  * 
- * <p>Clase Java para ClavePaginacionClienteType complex type.
+ * <p>Clase Java para ClavePaginacionClienteType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="ClavePaginacionClienteType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDEmisorFactura"&gt;
- *           &lt;complexType&gt;
- *             &lt;complexContent&gt;
- *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *                 &lt;sequence&gt;
- *                   &lt;element name="NombreRazon" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax120Type"/&gt;
- *                   &lt;element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/&gt;
- *                 &lt;/sequence&gt;
- *               &lt;/restriction&gt;
- *             &lt;/complexContent&gt;
- *           &lt;/complexType&gt;
- *         &lt;/element&gt;
- *         &lt;element name="NumSerieFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextoIDFacturaType"/&gt;
- *         &lt;element name="FechaExpedicionFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}fecha"/&gt;
- *         &lt;element name="Cliente" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="ClavePaginacionClienteType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDEmisorFactura">
+ *           <complexType>
+ *             <complexContent>
+ *               <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *                 <sequence>
+ *                   <element name="NombreRazon" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax120Type"/>
+ *                   <element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/>
+ *                 </sequence>
+ *               </restriction>
+ *             </complexContent>
+ *           </complexType>
+ *         </element>
+ *         <element name="NumSerieFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextoIDFacturaType"/>
+ *         <element name="FechaExpedicionFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}fecha"/>
+ *         <element name="Cliente" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -53,8 +53,16 @@ public class ClavePaginacionClienteType {
 
     @XmlElement(name = "IDEmisorFactura", required = true)
     protected ClavePaginacionClienteType.IDEmisorFactura idEmisorFactura;
+    /**
+     * Número y serie de la Factura del Emisor.
+     * 
+     */
     @XmlElement(name = "NumSerieFacturaEmisor", required = true)
     protected String numSerieFacturaEmisor;
+    /**
+     * Fecha de emisión de la factura
+     * 
+     */
     @XmlElement(name = "FechaExpedicionFacturaEmisor", required = true)
     protected String fechaExpedicionFacturaEmisor;
     @XmlElement(name = "Cliente", required = true)
@@ -85,7 +93,7 @@ public class ClavePaginacionClienteType {
     }
 
     /**
-     * Obtiene el valor de la propiedad numSerieFacturaEmisor.
+     * Número y serie de la Factura del Emisor.
      * 
      * @return
      *     possible object is
@@ -103,13 +111,14 @@ public class ClavePaginacionClienteType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getNumSerieFacturaEmisor()
      */
     public void setNumSerieFacturaEmisor(String value) {
         this.numSerieFacturaEmisor = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad fechaExpedicionFacturaEmisor.
+     * Fecha de emisión de la factura
      * 
      * @return
      *     possible object is
@@ -127,6 +136,7 @@ public class ClavePaginacionClienteType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getFechaExpedicionFacturaEmisor()
      */
     public void setFechaExpedicionFacturaEmisor(String value) {
         this.fechaExpedicionFacturaEmisor = value;
@@ -158,22 +168,22 @@ public class ClavePaginacionClienteType {
 
 
     /**
-     * <p>Clase Java para anonymous complex type.
+     * <p>Clase Java para anonymous complex type.</p>
      * 
-     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
      * 
-     * <pre>
-     * &lt;complexType&gt;
-     *   &lt;complexContent&gt;
-     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
-     *       &lt;sequence&gt;
-     *         &lt;element name="NombreRazon" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax120Type"/&gt;
-     *         &lt;element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/&gt;
-     *       &lt;/sequence&gt;
-     *     &lt;/restriction&gt;
-     *   &lt;/complexContent&gt;
-     * &lt;/complexType&gt;
-     * </pre>
+     * <pre>{@code
+     * <complexType>
+     *   <complexContent>
+     *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+     *       <sequence>
+     *         <element name="NombreRazon" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax120Type"/>
+     *         <element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/>
+     *       </sequence>
+     *     </restriction>
+     *   </complexContent>
+     * </complexType>
+     * }</pre>
      * 
      * 
      */

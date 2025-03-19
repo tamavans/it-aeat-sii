@@ -8,55 +8,55 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de Iva Devengado  
+ * Datos de Iva Devengado
  * 
- * <p>Clase Java para RespuestaIvaDevengadoType complex type.
+ * <p>Clase Java para RespuestaIvaDevengadoType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaIvaDevengadoType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="BI_RegimenGeneral0" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral0" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral7.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral7.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral10" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral10" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RegimenGeneral21" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RegimenGeneral21" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_AIBBienesYservicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_AIBBienesYservicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_OtrasOperacionesISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_OtrasOperacionesISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_ModificacionBasesCuotas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_ModificacionBasesCuotas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RecargoEquivalencia1.75" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RecargoEquivalencia1.75" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RecargoEquivalencia0.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RecargoEquivalencia0.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RecargoEquivalencia1" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RecargoEquivalencia1" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RecargoEquivalencia1.4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RecargoEquivalencia1.4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_RecargoEquivalencia5.2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_RecargoEquivalencia5.2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="BI_ModificacionBasesCuotasRecargoEquiv" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="CI_ModificacionBasesCuotasRecargoEquiv" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *         &lt;element name="TotalCuota" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaIvaDevengadoType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="BI_RegimenGeneral0" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral0" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral7.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral7.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral10" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral10" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RegimenGeneral21" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RegimenGeneral21" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_AIBBienesYservicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_AIBBienesYservicios" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_OtrasOperacionesISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_OtrasOperacionesISP" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_ModificacionBasesCuotas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_ModificacionBasesCuotas" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RecargoEquivalencia1.75" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RecargoEquivalencia1.75" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RecargoEquivalencia0.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RecargoEquivalencia0.5" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RecargoEquivalencia1" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RecargoEquivalencia1" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RecargoEquivalencia1.4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RecargoEquivalencia1.4" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_RecargoEquivalencia5.2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_RecargoEquivalencia5.2" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="BI_ModificacionBasesCuotasRecargoEquiv" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="CI_ModificacionBasesCuotasRecargoEquiv" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *         <element name="TotalCuota" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ImporteSgn16.2Type" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */

@@ -11,26 +11,26 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Respuesta a un envío Sii 
+ * Respuesta a un envío Sii
  * 
- * <p>Clase Java para RespuestaRecibidaPagoType complex type.
+ * <p>Clase Java para RespuestaRecibidaPagoType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaRecibidaPagoType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaRecibidaNombreBCType"/&gt;
- *         &lt;element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/&gt;
- *         &lt;element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/&gt;
- *         &lt;element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaRecibidaPagoType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaRecibidaNombreBCType"/>
+ *         <element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/>
+ *         <element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/>
+ *         <element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -43,18 +43,34 @@ import jakarta.xml.bind.annotation.XmlType;
 })
 public class RespuestaRecibidaPagoType {
 
+    /**
+     * Contraparte
+     * 
+     */
     @XmlElement(name = "IDFactura", required = true)
     protected IDFacturaRecibidaNombreBCType idFactura;
+    /**
+     * Estado del registro. Correcto, erróneo o aceptado con errores
+     * 
+     */
     @XmlElement(name = "EstadoRegistro", required = true)
     @XmlSchemaType(name = "string")
     protected EstadoRegistroType estadoRegistro;
+    /**
+     * Código del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "CodigoErrorRegistro")
     protected BigInteger codigoErrorRegistro;
+    /**
+     * Descripción detallada del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "DescripcionErrorRegistro")
     protected String descripcionErrorRegistro;
 
     /**
-     * Obtiene el valor de la propiedad idFactura.
+     * Contraparte
      * 
      * @return
      *     possible object is
@@ -72,13 +88,14 @@ public class RespuestaRecibidaPagoType {
      *     allowed object is
      *     {@link IDFacturaRecibidaNombreBCType }
      *     
+     * @see #getIDFactura()
      */
     public void setIDFactura(IDFacturaRecibidaNombreBCType value) {
         this.idFactura = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad estadoRegistro.
+     * Estado del registro. Correcto, erróneo o aceptado con errores
      * 
      * @return
      *     possible object is
@@ -96,13 +113,14 @@ public class RespuestaRecibidaPagoType {
      *     allowed object is
      *     {@link EstadoRegistroType }
      *     
+     * @see #getEstadoRegistro()
      */
     public void setEstadoRegistro(EstadoRegistroType value) {
         this.estadoRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad codigoErrorRegistro.
+     * Código del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -120,13 +138,14 @@ public class RespuestaRecibidaPagoType {
      *     allowed object is
      *     {@link BigInteger }
      *     
+     * @see #getCodigoErrorRegistro()
      */
     public void setCodigoErrorRegistro(BigInteger value) {
         this.codigoErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad descripcionErrorRegistro.
+     * Descripción detallada del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -144,6 +163,7 @@ public class RespuestaRecibidaPagoType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getDescripcionErrorRegistro()
      */
     public void setDescripcionErrorRegistro(String value) {
         this.descripcionErrorRegistro = value;

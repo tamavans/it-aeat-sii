@@ -10,24 +10,24 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para EstadoFactura2Type complex type.
+ * <p>Clase Java para EstadoFactura2Type complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="EstadoFactura2Type"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="TimestampUltimaModificacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}Timestamp"/&gt;
- *         &lt;element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}EstadoRegistroSIIType"/&gt;
- *         &lt;element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}ErrorDetalleType" minOccurs="0"/&gt;
- *         &lt;element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="EstadoFactura2Type">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="TimestampUltimaModificacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}Timestamp"/>
+ *         <element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}EstadoRegistroSIIType"/>
+ *         <element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}ErrorDetalleType" minOccurs="0"/>
+ *         <element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -42,11 +42,23 @@ public class EstadoFactura2Type {
 
     @XmlElement(name = "TimestampUltimaModificacion", required = true)
     protected String timestampUltimaModificacion;
+    /**
+     * Estado del registro almacenado en SII
+     * 
+     */
     @XmlElement(name = "EstadoRegistro", required = true)
     @XmlSchemaType(name = "string")
     protected EstadoRegistroSIIType estadoRegistro;
+    /**
+     * Código del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "CodigoErrorRegistro")
     protected BigInteger codigoErrorRegistro;
+    /**
+     * Descripción detallada del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "DescripcionErrorRegistro")
     protected String descripcionErrorRegistro;
 
@@ -75,7 +87,7 @@ public class EstadoFactura2Type {
     }
 
     /**
-     * Obtiene el valor de la propiedad estadoRegistro.
+     * Estado del registro almacenado en SII
      * 
      * @return
      *     possible object is
@@ -93,13 +105,14 @@ public class EstadoFactura2Type {
      *     allowed object is
      *     {@link EstadoRegistroSIIType }
      *     
+     * @see #getEstadoRegistro()
      */
     public void setEstadoRegistro(EstadoRegistroSIIType value) {
         this.estadoRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad codigoErrorRegistro.
+     * Código del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -117,13 +130,14 @@ public class EstadoFactura2Type {
      *     allowed object is
      *     {@link BigInteger }
      *     
+     * @see #getCodigoErrorRegistro()
      */
     public void setCodigoErrorRegistro(BigInteger value) {
         this.codigoErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad descripcionErrorRegistro.
+     * Descripción detallada del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -141,6 +155,7 @@ public class EstadoFactura2Type {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getDescripcionErrorRegistro()
      */
     public void setDescripcionErrorRegistro(String value) {
         this.descripcionErrorRegistro = value;

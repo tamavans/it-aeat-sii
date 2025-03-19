@@ -8,35 +8,35 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de identificación de factura expedida para operaciones de baja y consulta
+ * Datos de identificación de factura expedida para operaciones de baja y consulta
  * 
- * <p>Clase Java para IDFacturaExpedidaBCType complex type.
+ * <p>Clase Java para IDFacturaExpedidaBCType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="IDFacturaExpedidaBCType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDEmisorFactura"&gt;
- *           &lt;complexType&gt;
- *             &lt;complexContent&gt;
- *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *                 &lt;sequence&gt;
- *                   &lt;element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/&gt;
- *                 &lt;/sequence&gt;
- *               &lt;/restriction&gt;
- *             &lt;/complexContent&gt;
- *           &lt;/complexType&gt;
- *         &lt;/element&gt;
- *         &lt;element name="NumSerieFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextoIDFacturaType"/&gt;
- *         &lt;element name="FechaExpedicionFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}fecha"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="IDFacturaExpedidaBCType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDEmisorFactura">
+ *           <complexType>
+ *             <complexContent>
+ *               <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *                 <sequence>
+ *                   <element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/>
+ *                 </sequence>
+ *               </restriction>
+ *             </complexContent>
+ *           </complexType>
+ *         </element>
+ *         <element name="NumSerieFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextoIDFacturaType"/>
+ *         <element name="FechaExpedicionFacturaEmisor" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}fecha"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -50,8 +50,16 @@ public class IDFacturaExpedidaBCType {
 
     @XmlElement(name = "IDEmisorFactura", required = true)
     protected IDFacturaExpedidaBCType.IDEmisorFactura idEmisorFactura;
+    /**
+     * Nº Serie+Nº Factura de la Factura del Emisor.
+     * 
+     */
     @XmlElement(name = "NumSerieFacturaEmisor", required = true)
     protected String numSerieFacturaEmisor;
+    /**
+     * Fecha de emisión de la factura
+     * 
+     */
     @XmlElement(name = "FechaExpedicionFacturaEmisor", required = true)
     protected String fechaExpedicionFacturaEmisor;
 
@@ -80,7 +88,7 @@ public class IDFacturaExpedidaBCType {
     }
 
     /**
-     * Obtiene el valor de la propiedad numSerieFacturaEmisor.
+     * Nº Serie+Nº Factura de la Factura del Emisor.
      * 
      * @return
      *     possible object is
@@ -98,13 +106,14 @@ public class IDFacturaExpedidaBCType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getNumSerieFacturaEmisor()
      */
     public void setNumSerieFacturaEmisor(String value) {
         this.numSerieFacturaEmisor = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad fechaExpedicionFacturaEmisor.
+     * Fecha de emisión de la factura
      * 
      * @return
      *     possible object is
@@ -122,6 +131,7 @@ public class IDFacturaExpedidaBCType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getFechaExpedicionFacturaEmisor()
      */
     public void setFechaExpedicionFacturaEmisor(String value) {
         this.fechaExpedicionFacturaEmisor = value;
@@ -129,21 +139,21 @@ public class IDFacturaExpedidaBCType {
 
 
     /**
-     * <p>Clase Java para anonymous complex type.
+     * <p>Clase Java para anonymous complex type.</p>
      * 
-     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
      * 
-     * <pre>
-     * &lt;complexType&gt;
-     *   &lt;complexContent&gt;
-     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
-     *       &lt;sequence&gt;
-     *         &lt;element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/&gt;
-     *       &lt;/sequence&gt;
-     *     &lt;/restriction&gt;
-     *   &lt;/complexContent&gt;
-     * &lt;/complexType&gt;
-     * </pre>
+     * <pre>{@code
+     * <complexType>
+     *   <complexContent>
+     *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+     *       <sequence>
+     *         <element name="NIF" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}NIFType"/>
+     *       </sequence>
+     *     </restriction>
+     *   </complexContent>
+     * </complexType>
+     * }</pre>
      * 
      * 
      */

@@ -10,21 +10,21 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para RespuestaConsultaLRDetOperIntracomunitariasType complex type.
+ * <p>Clase Java para RespuestaConsultaLRDetOperIntracomunitariasType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaConsultaLRDetOperIntracomunitariasType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="RegistroRespuestaConsultaLRDetOperIntracomunitarias" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaDetOperIntracomunitariasType" maxOccurs="10000" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaConsultaLRDetOperIntracomunitariasType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RespuestaConsultaLRFacturasType">
+ *       <sequence>
+ *         <element name="RegistroRespuestaConsultaLRDetOperIntracomunitarias" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaConsultaLR.xsd}RegistroRespuestaConsultaDetOperIntracomunitariasType" maxOccurs="10000" minOccurs="0"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -42,28 +42,31 @@ public class RespuestaConsultaLRDetOperIntracomunitariasType
     /**
      * Gets the value of the registroRespuestaConsultaLRDetOperIntracomunitarias property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the Jakarta XML Binding object.
-     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRDetOperIntracomunitarias property.
+     * returned list will be present inside the JAXB object.
+     * This is why there is not a <CODE>set</CODE> method for the registroRespuestaConsultaLRDetOperIntracomunitarias property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getRegistroRespuestaConsultaLRDetOperIntracomunitarias().add(newItem);
+     * getRegistroRespuestaConsultaLRDetOperIntracomunitarias().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link RegistroRespuestaConsultaDetOperIntracomunitariasType }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the registroRespuestaConsultaLRDetOperIntracomunitarias property.
      */
     public List<RegistroRespuestaConsultaDetOperIntracomunitariasType> getRegistroRespuestaConsultaLRDetOperIntracomunitarias() {
         if (registroRespuestaConsultaLRDetOperIntracomunitarias == null) {
-            registroRespuestaConsultaLRDetOperIntracomunitarias = new ArrayList<RegistroRespuestaConsultaDetOperIntracomunitariasType>();
+            registroRespuestaConsultaLRDetOperIntracomunitarias = new ArrayList<>();
         }
         return this.registroRespuestaConsultaLRDetOperIntracomunitarias;
     }

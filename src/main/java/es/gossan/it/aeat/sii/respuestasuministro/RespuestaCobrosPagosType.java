@@ -12,26 +12,26 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Respuesta a un envío Sii de baja
+ * Respuesta a un envío Sii de baja
  * 
- * <p>Clase Java para RespuestaCobrosPagosType complex type.
+ * <p>Clase Java para RespuestaCobrosPagosType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaCobrosPagosType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
- *         &lt;element name="DatosPresentacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}DatosPresentacionType" minOccurs="0"/&gt;
- *         &lt;element name="Cabecera" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}CabeceraSiiCobrosPagos"/&gt;
- *         &lt;element name="EstadoEnvio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoEnvioType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaCobrosPagosType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *         <element name="DatosPresentacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}DatosPresentacionType" minOccurs="0"/>
+ *         <element name="Cabecera" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}CabeceraSiiCobrosPagos"/>
+ *         <element name="EstadoEnvio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoEnvioType"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -48,18 +48,37 @@ import jakarta.xml.bind.annotation.XmlType;
 })
 public class RespuestaCobrosPagosType {
 
+    /**
+     * CSV asociado al envío generado por AEAT. Solo se genera si no hay rechazo del envio
+     * 
+     */
     @XmlElement(name = "CSV")
     protected String csv;
+    /**
+     * Se devuelven datos de la presentacion realizada. Solo se genera si no hay rechazo del envio
+     * 
+     */
     @XmlElement(name = "DatosPresentacion")
     protected DatosPresentacionType datosPresentacion;
+    /**
+     * Se devuelve la cabecera que se incluó en el envío.
+     * 
+     */
     @XmlElement(name = "Cabecera", required = true)
     protected CabeceraSiiCobrosPagos cabecera;
+    /**
+     * Estado del envío en conjunto. 
+     * 						Si los datos de cabecera y todos los registros son correctos,el estado es correcto. 
+     * 						En caso de estructura y cabecera correctos donde todos los registros son incorrectos, el estado es incorrecto
+     * 						En caso de estructura y cabecera correctos con al menos un registro incorrecto o aceptado con errores, el estado global es parcialmente correcto.
+     * 
+     */
     @XmlElement(name = "EstadoEnvio", required = true)
     @XmlSchemaType(name = "string")
     protected EstadoEnvioType estadoEnvio;
 
     /**
-     * Obtiene el valor de la propiedad csv.
+     * CSV asociado al envío generado por AEAT. Solo se genera si no hay rechazo del envio
      * 
      * @return
      *     possible object is
@@ -77,13 +96,14 @@ public class RespuestaCobrosPagosType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getCSV()
      */
     public void setCSV(String value) {
         this.csv = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad datosPresentacion.
+     * Se devuelven datos de la presentacion realizada. Solo se genera si no hay rechazo del envio
      * 
      * @return
      *     possible object is
@@ -101,13 +121,14 @@ public class RespuestaCobrosPagosType {
      *     allowed object is
      *     {@link DatosPresentacionType }
      *     
+     * @see #getDatosPresentacion()
      */
     public void setDatosPresentacion(DatosPresentacionType value) {
         this.datosPresentacion = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad cabecera.
+     * Se devuelve la cabecera que se incluó en el envío.
      * 
      * @return
      *     possible object is
@@ -125,13 +146,17 @@ public class RespuestaCobrosPagosType {
      *     allowed object is
      *     {@link CabeceraSiiCobrosPagos }
      *     
+     * @see #getCabecera()
      */
     public void setCabecera(CabeceraSiiCobrosPagos value) {
         this.cabecera = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad estadoEnvio.
+     * Estado del envío en conjunto. 
+     * 						Si los datos de cabecera y todos los registros son correctos,el estado es correcto. 
+     * 						En caso de estructura y cabecera correctos donde todos los registros son incorrectos, el estado es incorrecto
+     * 						En caso de estructura y cabecera correctos con al menos un registro incorrecto o aceptado con errores, el estado global es parcialmente correcto.
      * 
      * @return
      *     possible object is
@@ -149,6 +174,7 @@ public class RespuestaCobrosPagosType {
      *     allowed object is
      *     {@link EstadoEnvioType }
      *     
+     * @see #getEstadoEnvio()
      */
     public void setEstadoEnvio(EstadoEnvioType value) {
         this.estadoEnvio = value;

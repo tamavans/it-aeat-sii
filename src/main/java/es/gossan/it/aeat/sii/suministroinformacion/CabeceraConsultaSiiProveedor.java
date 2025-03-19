@@ -8,24 +8,24 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de contexto de un suministro sin especificar el tipo de comunicacion 
+ * Datos de contexto de un suministro sin especificar el tipo de comunicacion
  * 
- * <p>Clase Java para CabeceraConsultaSiiProveedor complex type.
+ * <p>Clase Java para CabeceraConsultaSiiProveedor complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="CabeceraConsultaSiiProveedor"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/&gt;
- *         &lt;element name="TitularLRFR" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="CabeceraConsultaSiiProveedor">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/>
+ *         <element name="TitularLRFR" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaUnicaESType"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -38,6 +38,10 @@ public class CabeceraConsultaSiiProveedor {
 
     @XmlElement(name = "IDVersionSii", required = true)
     protected String idVersionSii;
+    /**
+     * Titular del libro de registro de facturas recibidas
+     * 
+     */
     @XmlElement(name = "TitularLRFR", required = true)
     protected PersonaFisicaJuridicaUnicaESType titularLRFR;
 
@@ -66,7 +70,7 @@ public class CabeceraConsultaSiiProveedor {
     }
 
     /**
-     * Obtiene el valor de la propiedad titularLRFR.
+     * Titular del libro de registro de facturas recibidas
      * 
      * @return
      *     possible object is
@@ -84,6 +88,7 @@ public class CabeceraConsultaSiiProveedor {
      *     allowed object is
      *     {@link PersonaFisicaJuridicaUnicaESType }
      *     
+     * @see #getTitularLRFR()
      */
     public void setTitularLRFR(PersonaFisicaJuridicaUnicaESType value) {
         this.titularLRFR = value;

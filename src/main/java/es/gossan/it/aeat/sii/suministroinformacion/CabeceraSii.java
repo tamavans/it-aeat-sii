@@ -9,25 +9,25 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Datos de contexto de un suministro 
+ * Datos de contexto de un suministro
  * 
- * <p>Clase Java para CabeceraSii complex type.
+ * <p>Clase Java para CabeceraSii complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="CabeceraSii"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/&gt;
- *         &lt;element name="Titular" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaESType"/&gt;
- *         &lt;element name="TipoComunicacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ClaveTipoComunicacionType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="CabeceraSii">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDVersionSii" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}VersionSiiType"/>
+ *         <element name="Titular" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaESType"/>
+ *         <element name="TipoComunicacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ClaveTipoComunicacionType"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -41,6 +41,10 @@ public class CabeceraSii {
 
     @XmlElement(name = "IDVersionSii", required = true)
     protected String idVersionSii;
+    /**
+     * Titular de los libros de registro que suministra la información
+     * 
+     */
     @XmlElement(name = "Titular", required = true)
     protected PersonaFisicaJuridicaESType titular;
     @XmlElement(name = "TipoComunicacion", required = true)
@@ -72,7 +76,7 @@ public class CabeceraSii {
     }
 
     /**
-     * Obtiene el valor de la propiedad titular.
+     * Titular de los libros de registro que suministra la información
      * 
      * @return
      *     possible object is
@@ -90,6 +94,7 @@ public class CabeceraSii {
      *     allowed object is
      *     {@link PersonaFisicaJuridicaESType }
      *     
+     * @see #getTitular()
      */
     public void setTitular(PersonaFisicaJuridicaESType value) {
         this.titular = value;

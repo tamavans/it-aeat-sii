@@ -11,24 +11,24 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * Datos correspondientes al libro de Facturas emitidas 
+ * Datos correspondientes al libro de Facturas emitidas
  * 
- * <p>Clase Java para LRfacturasEmitidasType complex type.
+ * <p>Clase Java para LRfacturasEmitidasType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="LRfacturasEmitidasType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaExpedidaType"/&gt;
- *         &lt;element name="FacturaExpedida" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}FacturaExpedidaType"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/extension&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="LRfacturasEmitidasType">
+ *   <complexContent>
+ *     <extension base="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}RegistroSii">
+ *       <sequence>
+ *         <element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaExpedidaType"/>
+ *         <element name="FacturaExpedida" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}FacturaExpedidaType"/>
+ *       </sequence>
+ *     </extension>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -43,6 +43,10 @@ public class LRfacturasEmitidasType
 
     @XmlElement(name = "IDFactura", required = true)
     protected IDFacturaExpedidaType idFactura;
+    /**
+     * Factura correspondiente al libro de facturas expedidas.
+     * 
+     */
     @XmlElement(name = "FacturaExpedida", required = true)
     protected FacturaExpedidaType facturaExpedida;
 
@@ -71,7 +75,7 @@ public class LRfacturasEmitidasType
     }
 
     /**
-     * Obtiene el valor de la propiedad facturaExpedida.
+     * Factura correspondiente al libro de facturas expedidas.
      * 
      * @return
      *     possible object is
@@ -89,6 +93,7 @@ public class LRfacturasEmitidasType
      *     allowed object is
      *     {@link FacturaExpedidaType }
      *     
+     * @see #getFacturaExpedida()
      */
     public void setFacturaExpedida(FacturaExpedidaType value) {
         this.facturaExpedida = value;

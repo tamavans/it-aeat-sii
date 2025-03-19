@@ -11,28 +11,28 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Respuesta a un envío Sii 
+ * Respuesta a un envío Sii
  * 
- * <p>Clase Java para RespuestaExpedidaBajaType complex type.
+ * <p>Clase Java para RespuestaExpedidaBajaType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaExpedidaBajaType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaExpedidaType"/&gt;
- *         &lt;element name="RefExterna" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax60Type" minOccurs="0"/&gt;
- *         &lt;element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/&gt;
- *         &lt;element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/&gt;
- *         &lt;element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/&gt;
- *         &lt;element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaExpedidaBajaType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="IDFactura" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}IDFacturaExpedidaType"/>
+ *         <element name="RefExterna" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax60Type" minOccurs="0"/>
+ *         <element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/>
+ *         <element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/>
+ *         <element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/>
+ *         <element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -47,22 +47,42 @@ import jakarta.xml.bind.annotation.XmlType;
 })
 public class RespuestaExpedidaBajaType {
 
+    /**
+     * Factura Expedida
+     * 
+     */
     @XmlElement(name = "IDFactura", required = true)
     protected IDFacturaExpedidaType idFactura;
     @XmlElement(name = "RefExterna")
     protected String refExterna;
+    /**
+     * Estado del registro. Correcto, Incorrecto o Aceptado con errores
+     * 
+     */
     @XmlElement(name = "EstadoRegistro", required = true)
     @XmlSchemaType(name = "string")
     protected EstadoRegistroType estadoRegistro;
+    /**
+     * Código del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "CodigoErrorRegistro")
     protected BigInteger codigoErrorRegistro;
+    /**
+     * Descripción detallada del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "DescripcionErrorRegistro")
     protected String descripcionErrorRegistro;
+    /**
+     * CSV asociado a la factura registrada previamente en el sistema. Solo se suministra si la factura es rechazada porque ya está dada de baja
+     * 
+     */
     @XmlElement(name = "CSV")
     protected String csv;
 
     /**
-     * Obtiene el valor de la propiedad idFactura.
+     * Factura Expedida
      * 
      * @return
      *     possible object is
@@ -80,6 +100,7 @@ public class RespuestaExpedidaBajaType {
      *     allowed object is
      *     {@link IDFacturaExpedidaType }
      *     
+     * @see #getIDFactura()
      */
     public void setIDFactura(IDFacturaExpedidaType value) {
         this.idFactura = value;
@@ -110,7 +131,7 @@ public class RespuestaExpedidaBajaType {
     }
 
     /**
-     * Obtiene el valor de la propiedad estadoRegistro.
+     * Estado del registro. Correcto, Incorrecto o Aceptado con errores
      * 
      * @return
      *     possible object is
@@ -128,13 +149,14 @@ public class RespuestaExpedidaBajaType {
      *     allowed object is
      *     {@link EstadoRegistroType }
      *     
+     * @see #getEstadoRegistro()
      */
     public void setEstadoRegistro(EstadoRegistroType value) {
         this.estadoRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad codigoErrorRegistro.
+     * Código del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -152,13 +174,14 @@ public class RespuestaExpedidaBajaType {
      *     allowed object is
      *     {@link BigInteger }
      *     
+     * @see #getCodigoErrorRegistro()
      */
     public void setCodigoErrorRegistro(BigInteger value) {
         this.codigoErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad descripcionErrorRegistro.
+     * Descripción detallada del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -176,13 +199,14 @@ public class RespuestaExpedidaBajaType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getDescripcionErrorRegistro()
      */
     public void setDescripcionErrorRegistro(String value) {
         this.descripcionErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad csv.
+     * CSV asociado a la factura registrada previamente en el sistema. Solo se suministra si la factura es rechazada porque ya está dada de baja
      * 
      * @return
      *     possible object is
@@ -200,6 +224,7 @@ public class RespuestaExpedidaBajaType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getCSV()
      */
     public void setCSV(String value) {
         this.csv = value;

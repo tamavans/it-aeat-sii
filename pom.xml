@@ -25,10 +25,10 @@
 		DEPENDENCIAS
 		===========================================================================================
 		-->
-		<jakarta.xml.soap-api-version>2.0.1</jakarta.xml.soap-api-version>
-		<cxf.version>4.0.6</cxf.version>
+		<jakarta.xml.soap-api-version>3.0.2</jakarta.xml.soap-api-version>
+		<cxf.version>4.1.1</cxf.version>
 		<jakarta.xml.bind-api-version>4.0.2</jakarta.xml.bind-api-version>
-		<jakarta.xml.ws-api-version>3.0.1</jakarta.xml.ws-api-version>
+		<jakarta.xml.ws-api-version>4.0.2</jakarta.xml.ws-api-version>
 		<jakarta.jws-api-version>3.0.0</jakarta.jws-api-version>
 		<jaxb-runtime-version>4.0.5</jaxb-runtime-version>
 	</properties>

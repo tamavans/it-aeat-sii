@@ -12,40 +12,40 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- *  Respuesta a un envío Sii 
+ * Respuesta a un envío Sii
  * 
- * <p>Clase Java para RespuestaOperacionesSegurosBajaType complex type.
+ * <p>Clase Java para RespuestaOperacionesSegurosBajaType complex type.</p>
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
  * 
- * <pre>
- * &lt;complexType name="RespuestaOperacionesSegurosBajaType"&gt;
- *   &lt;complexContent&gt;
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *       &lt;sequence&gt;
- *         &lt;element name="PeriodoLiquidacion"&gt;
- *           &lt;complexType&gt;
- *             &lt;complexContent&gt;
- *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
- *                 &lt;sequence&gt;
- *                   &lt;element name="Ejercicio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}YearType"/&gt;
- *                   &lt;element name="Periodo" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TipoPeriodoType"/&gt;
- *                 &lt;/sequence&gt;
- *               &lt;/restriction&gt;
- *             &lt;/complexContent&gt;
- *           &lt;/complexType&gt;
- *         &lt;/element&gt;
- *         &lt;element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/&gt;
- *         &lt;element name="ClaveOperacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ClaveOperacionType"/&gt;
- *         &lt;element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/&gt;
- *         &lt;element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/&gt;
- *         &lt;element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/&gt;
- *         &lt;element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
- *       &lt;/sequence&gt;
- *     &lt;/restriction&gt;
- *   &lt;/complexContent&gt;
- * &lt;/complexType&gt;
- * </pre>
+ * <pre>{@code
+ * <complexType name="RespuestaOperacionesSegurosBajaType">
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="PeriodoLiquidacion">
+ *           <complexType>
+ *             <complexContent>
+ *               <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *                 <sequence>
+ *                   <element name="Ejercicio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}YearType"/>
+ *                   <element name="Periodo" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TipoPeriodoType"/>
+ *                 </sequence>
+ *               </restriction>
+ *             </complexContent>
+ *           </complexType>
+ *         </element>
+ *         <element name="Contraparte" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}PersonaFisicaJuridicaType"/>
+ *         <element name="ClaveOperacion" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}ClaveOperacionType"/>
+ *         <element name="EstadoRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}EstadoRegistroType"/>
+ *         <element name="CodigoErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd}ErrorDetalleType" minOccurs="0"/>
+ *         <element name="DescripcionErrorRegistro" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TextMax500Type" minOccurs="0"/>
+ *         <element name="CSV" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
  * 
  * 
  */
@@ -63,18 +63,38 @@ public class RespuestaOperacionesSegurosBajaType {
 
     @XmlElement(name = "PeriodoLiquidacion", required = true)
     protected RespuestaOperacionesSegurosBajaType.PeriodoLiquidacion periodoLiquidacion;
+    /**
+     * Permite identificar la factura línea del suministro a la que se refiere la respuesta.
+     * 
+     */
     @XmlElement(name = "Contraparte", required = true)
     protected PersonaFisicaJuridicaType contraparte;
     @XmlElement(name = "ClaveOperacion", required = true)
     @XmlSchemaType(name = "string")
     protected ClaveOperacionType claveOperacion;
+    /**
+     * Estado del registro. Correcto, erróneo o aceptado con errores
+     * 
+     */
     @XmlElement(name = "EstadoRegistro", required = true)
     @XmlSchemaType(name = "string")
     protected EstadoRegistroType estadoRegistro;
+    /**
+     * Código del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "CodigoErrorRegistro")
     protected BigInteger codigoErrorRegistro;
+    /**
+     * Descripción detallada del error de registro, en su caso.
+     * 
+     */
     @XmlElement(name = "DescripcionErrorRegistro")
     protected String descripcionErrorRegistro;
+    /**
+     * CSV asociado al registro. Solo se suministra si el registro es rechazado porque ya está dada de baja
+     * 
+     */
     @XmlElement(name = "CSV")
     protected String csv;
 
@@ -103,7 +123,7 @@ public class RespuestaOperacionesSegurosBajaType {
     }
 
     /**
-     * Obtiene el valor de la propiedad contraparte.
+     * Permite identificar la factura línea del suministro a la que se refiere la respuesta.
      * 
      * @return
      *     possible object is
@@ -121,6 +141,7 @@ public class RespuestaOperacionesSegurosBajaType {
      *     allowed object is
      *     {@link PersonaFisicaJuridicaType }
      *     
+     * @see #getContraparte()
      */
     public void setContraparte(PersonaFisicaJuridicaType value) {
         this.contraparte = value;
@@ -151,7 +172,7 @@ public class RespuestaOperacionesSegurosBajaType {
     }
 
     /**
-     * Obtiene el valor de la propiedad estadoRegistro.
+     * Estado del registro. Correcto, erróneo o aceptado con errores
      * 
      * @return
      *     possible object is
@@ -169,13 +190,14 @@ public class RespuestaOperacionesSegurosBajaType {
      *     allowed object is
      *     {@link EstadoRegistroType }
      *     
+     * @see #getEstadoRegistro()
      */
     public void setEstadoRegistro(EstadoRegistroType value) {
         this.estadoRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad codigoErrorRegistro.
+     * Código del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -193,13 +215,14 @@ public class RespuestaOperacionesSegurosBajaType {
      *     allowed object is
      *     {@link BigInteger }
      *     
+     * @see #getCodigoErrorRegistro()
      */
     public void setCodigoErrorRegistro(BigInteger value) {
         this.codigoErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad descripcionErrorRegistro.
+     * Descripción detallada del error de registro, en su caso.
      * 
      * @return
      *     possible object is
@@ -217,13 +240,14 @@ public class RespuestaOperacionesSegurosBajaType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getDescripcionErrorRegistro()
      */
     public void setDescripcionErrorRegistro(String value) {
         this.descripcionErrorRegistro = value;
     }
 
     /**
-     * Obtiene el valor de la propiedad csv.
+     * CSV asociado al registro. Solo se suministra si el registro es rechazado porque ya está dada de baja
      * 
      * @return
      *     possible object is
@@ -241,6 +265,7 @@ public class RespuestaOperacionesSegurosBajaType {
      *     allowed object is
      *     {@link String }
      *     
+     * @see #getCSV()
      */
     public void setCSV(String value) {
         this.csv = value;
@@ -248,24 +273,24 @@ public class RespuestaOperacionesSegurosBajaType {
 
 
     /**
-     *  Período al que corresponden los apuntes. todos los apuntes deben corresponder al mismo período impositivo 
+     * Período al que corresponden los apuntes. todos los apuntes deben corresponder al mismo período impositivo
      * 
-     * <p>Clase Java para anonymous complex type.
+     * <p>Clase Java para anonymous complex type.</p>
      * 
-     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
+     * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
      * 
-     * <pre>
-     * &lt;complexType&gt;
-     *   &lt;complexContent&gt;
-     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
-     *       &lt;sequence&gt;
-     *         &lt;element name="Ejercicio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}YearType"/&gt;
-     *         &lt;element name="Periodo" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TipoPeriodoType"/&gt;
-     *       &lt;/sequence&gt;
-     *     &lt;/restriction&gt;
-     *   &lt;/complexContent&gt;
-     * &lt;/complexType&gt;
-     * </pre>
+     * <pre>{@code
+     * <complexType>
+     *   <complexContent>
+     *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+     *       <sequence>
+     *         <element name="Ejercicio" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}YearType"/>
+     *         <element name="Periodo" type="{https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd}TipoPeriodoType"/>
+     *       </sequence>
+     *     </restriction>
+     *   </complexContent>
+     * </complexType>
+     * }</pre>
      * 
      * 
      */

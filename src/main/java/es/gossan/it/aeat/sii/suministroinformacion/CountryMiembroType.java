@@ -6,43 +6,45 @@ import jakarta.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Clase Java para CountryMiembroType.
  * 
- * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * <pre>
- * &lt;simpleType name="CountryMiembroType"&gt;
- *   &lt;restriction base="{http://www.w3.org/2001/XMLSchema}string"&gt;
- *     &lt;enumeration value="DE"/&gt;
- *     &lt;enumeration value="AT"/&gt;
- *     &lt;enumeration value="BE"/&gt;
- *     &lt;enumeration value="BG"/&gt;
- *     &lt;enumeration value="CZ"/&gt;
- *     &lt;enumeration value="CY"/&gt;
- *     &lt;enumeration value="HR"/&gt;
- *     &lt;enumeration value="DK"/&gt;
- *     &lt;enumeration value="SK"/&gt;
- *     &lt;enumeration value="SI"/&gt;
- *     &lt;enumeration value="ES"/&gt;
- *     &lt;enumeration value="EE"/&gt;
- *     &lt;enumeration value="FI"/&gt;
- *     &lt;enumeration value="FR"/&gt;
- *     &lt;enumeration value="GR"/&gt;
- *     &lt;enumeration value="HU"/&gt;
- *     &lt;enumeration value="IE"/&gt;
- *     &lt;enumeration value="IT"/&gt;
- *     &lt;enumeration value="LV"/&gt;
- *     &lt;enumeration value="LT"/&gt;
- *     &lt;enumeration value="LU"/&gt;
- *     &lt;enumeration value="MT"/&gt;
- *     &lt;enumeration value="NL"/&gt;
- *     &lt;enumeration value="PL"/&gt;
- *     &lt;enumeration value="PT"/&gt;
- *     &lt;enumeration value="GB"/&gt;
- *     &lt;enumeration value="RO"/&gt;
- *     &lt;enumeration value="SE"/&gt;
- *   &lt;/restriction&gt;
- * &lt;/simpleType&gt;
- * </pre>
+ * 
+ * <p>Clase Java para CountryMiembroType.</p>
+ * 
+ * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.</p>
+ * <pre>{@code
+ * <simpleType name="CountryMiembroType">
+ *   <restriction base="{http://www.w3.org/2001/XMLSchema}string">
+ *     <enumeration value="DE"/>
+ *     <enumeration value="AT"/>
+ *     <enumeration value="BE"/>
+ *     <enumeration value="BG"/>
+ *     <enumeration value="CZ"/>
+ *     <enumeration value="CY"/>
+ *     <enumeration value="HR"/>
+ *     <enumeration value="DK"/>
+ *     <enumeration value="SK"/>
+ *     <enumeration value="SI"/>
+ *     <enumeration value="ES"/>
+ *     <enumeration value="EE"/>
+ *     <enumeration value="FI"/>
+ *     <enumeration value="FR"/>
+ *     <enumeration value="GR"/>
+ *     <enumeration value="HU"/>
+ *     <enumeration value="IE"/>
+ *     <enumeration value="IT"/>
+ *     <enumeration value="LV"/>
+ *     <enumeration value="LT"/>
+ *     <enumeration value="LU"/>
+ *     <enumeration value="MT"/>
+ *     <enumeration value="NL"/>
+ *     <enumeration value="PL"/>
+ *     <enumeration value="PT"/>
+ *     <enumeration value="GB"/>
+ *     <enumeration value="RO"/>
+ *     <enumeration value="SE"/>
+ *   </restriction>
+ * </simpleType>
+ * }</pre>
  * 
  */
 @XmlType(name = "CountryMiembroType")
